@@ -1,0 +1,1047 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Notebook Notes</title>
+  <link href="https://fonts.googleapis.com/css2?family=Bad+Script&display=swap" rel="stylesheet">
+  <style>
+    body { background-color: white; margin: 0; padding: 2rem; font-family: "Bad Script", cursive; font-style: normal; }
+    .notebook-container { background-color: white; position: relative; min-height: 100vh; padding-left: 2rem; padding-right: 2rem; padding-top: 32px; padding-bottom: 64px; font-family: "Bad Script", cursive; font-style: normal; box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.1); max-width: 850px; margin: 0 auto; border-radius: 8px; border: 1px solid rgba(0, 0, 0, 0.05); }
+    .notebook-container::before { display: none; }
+    .notebook-content { position: relative; z-index: 1; outline: none; }
+    .notebook-content, .notebook-content * { font-family: "Bad Script", cursive !important; font-style: normal !important; }
+    .notebook-content h1, .notebook-content h2, .notebook-content h3, .notebook-content h4, .notebook-content p, .notebook-content ul, .notebook-content ol, .notebook-content li, .notebook-content div { margin: 0; padding: 0; line-height: 1.5; }
+    .notebook-content h1 { font-size: 32px; font-weight: 700; margin-bottom: 32px; }
+    .notebook-content h2 { font-size: 28px; font-weight: 600; margin-bottom: 32px; }
+    .notebook-content h3 { font-size: 24px; font-weight: 600; }
+    .notebook-content ul { list-style-type: none; margin-left: 32px; margin-bottom: 32px; }
+    .notebook-content ul li { position: relative; }
+    .notebook-content ul li::before { content: '✿'; position: absolute; left: -1.5rem; font-size: 1.2rem; }
+    .notebook-content ul li:nth-child(5n+1)::before { color: #d946ef; }
+    .notebook-content ul li:nth-child(5n+2)::before { color: #3b82f6; }
+    .notebook-content ul li:nth-child(5n+3)::before { color: #10b981; }
+    .notebook-content ul li:nth-child(5n+4)::before { color: #f59e0b; }
+    .notebook-content ul li:nth-child(5n+5)::before { color: #ef4444; }
+    .notebook-content ol { margin-left: 32px; margin-bottom: 32px; }
+    .notebook-content ol li { list-style-type: decimal; }
+    .notebook-content p { margin-bottom: 32px; }
+    .notebook-content .topic-heading { display: inline; text-decoration: underline; text-decoration-style: dashed; text-underline-offset: 6px; text-decoration-thickness: 2px; line-height: 1.5; }
+    .notebook-content h2:nth-of-type(5n+1), .notebook-content h3:nth-of-type(5n+1) { color: #1e3a8a; text-decoration-color: #1e3a8a; }
+    .notebook-content h2:nth-of-type(5n+2), .notebook-content h3:nth-of-type(5n+2) { color: #7e22ce; text-decoration-color: #7e22ce; }
+    .notebook-content h2:nth-of-type(5n+3), .notebook-content h3:nth-of-type(5n+3) { color: #047857; text-decoration-color: #047857; }
+    .notebook-content h2:nth-of-type(5n+4), .notebook-content h3:nth-of-type(5n+4) { color: #b45309; text-decoration-color: #b45309; }
+    .notebook-content h2:nth-of-type(5n+5), .notebook-content h3:nth-of-type(5n+5) { color: #be123c; text-decoration-color: #be123c; }
+    .notebook-content .question { color: #991b1b; font-weight: 600; margin-top: 1rem; }
+    .notebook-content .answer { color: #166534; margin-left: 1.5rem; font-style: normal; }
+    .notebook-content mark { background-color: rgba(255, 255, 0, 0.4); border-radius: 2px; padding: 2px 0; color: inherit; }
+    .ink-blue { color: #000080; } .ink-black { color: #1a1a1a; } .ink-red { color: #cc0000; }
+    .notebook-content img, .notebook-content svg { max-width: 100%; height: auto; border-radius: 8px; margin: 16px 0; box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1); display: block; }
+    .notebook-content table { width: 100%; border-collapse: collapse; margin-bottom: 32px; background-color: rgba(255, 255, 255, 0.5); }
+    .notebook-content th, .notebook-content td { border: 2px solid #1e3a8a; padding: 8px 16px; text-align: left; line-height: 1.5; }
+    .notebook-content th { font-weight: bold; background-color: rgba(30, 58, 138, 0.1); color: #1e3a8a; }
+    .text-xl { font-size: 1.25rem; line-height: 1.75rem; }
+    .text-2xl { font-size: 1.5rem; line-height: 2rem; }
+    .text-3xl { font-size: 1.875rem; line-height: 2.25rem; }
+  </style>
+</head>
+<body>
+  <div class="notebook-container text-2xl ink-blue">
+    <div class="notebook-content">
+      <link href="https://fonts.googleapis.com/css2?family=Bad+Script&amp;display=swap" rel="stylesheet">
+<style>
+    .notebook-container {
+        font-family: 'Bad Script', cursive, sans-serif;
+        line-height: 1.8;
+        color: #1f2937;
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 40px;
+        background-color: #fdfbf7;
+        background-image: linear-gradient(#e5e7eb 1px, transparent 1px);
+        background-size: 100% 2rem;
+        border-radius: 12px;
+        box-shadow: 10px 10px 30px rgba(0,0,0,0.1), -10px -10px 30px rgba(255,255,255,0.8);
+        border-left: 5px solid #ef4444;
+    }
+    .topic-heading {
+        color: #b91c1c; 
+        border-bottom: 3px solid #b91c1c; 
+        padding-bottom: 8px; 
+        font-size: 2.5em;
+        margin-top: 50px;
+        text-shadow: 1px 1px 2px rgba(0,0,0,0.1);
+    }
+    .question {
+        background-color: #f3f4f6; 
+        padding: 20px; 
+        margin-top: 20px; 
+        border-left: 5px solid #3b82f6; 
+        border-radius: 4px;
+        font-size: 1.2em;
+        font-weight: bold;
+        color: #1e3a8a;
+        box-shadow: inset 0 0 10px rgba(0,0,0,0.05);
+    }
+    .answer {
+        background-color: #ecfdf5; 
+        padding: 20px; 
+        margin-bottom: 25px; 
+        border-left: 5px solid #10b981; 
+        border-radius: 4px;
+        font-size: 1.2em;
+        color: #065f46;
+        box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+    }
+    .highlight-blue { color: #2563eb; font-weight: bold; }
+    .highlight-green { color: #059669; font-weight: bold; }
+    .highlight-purple { color: #7e22ce; font-weight: bold; }
+    .highlight-red { color: #dc2626; font-weight: bold; }
+    
+    table { width: 100%; border-collapse: collapse; margin: 25px 0; box-shadow: 0 4px 8px rgba(0,0,0,0.1); background: white; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; font-size: 0.95em; }
+    th { background-color: #1e3a8a; color: white; padding: 15px; text-align: left; border: 1px solid #cbd5e1; font-size: 1.1em; }
+    td { padding: 12px; border: 1px solid #cbd5e1; color: #374151; }
+    tr:nth-child(even) { background-color: #f8fafc; }
+    code { font-family: 'Courier New', Courier, monospace; background: #fee2e2; padding: 2px 6px; border-radius: 4px; color: #b91c1c; font-weight: bold; font-size: 1.1em;}
+    .image-container { text-align: center; margin: 30px 0; }
+    .image-container img { border-radius: 12px; box-shadow: 0 10px 20px rgba(0,0,0,0.2); max-width: 100%; height: auto; border: 4px solid white; }
+    
+    .case-study {
+        background-color: #fff7ed;
+        padding: 25px;
+        border: 2px dashed #f97316;
+        border-radius: 10px;
+        margin-top: 30px;
+    }
+    .case-study h4 { color: #c2410c; font-size: 1.5em; margin-top: 0; font-family: 'Segoe UI', sans-serif;}
+</style>
+
+<div class="notebook-container">
+
+    <div style="text-align: center; margin-bottom: 40px; padding: 40px; background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 100%); color: white; border-radius: 12px; box-shadow: 0 10px 20px rgba(0,0,0,0.15); transform: rotate(-1deg);">
+        <h1 style="font-size: 4em; margin: 0; text-transform: uppercase; letter-spacing: 3px; font-family: 'Segoe UI', sans-serif;">Metals and Non-Metals</h1>
+        <p style="font-size: 1.8em; margin-top: 10px;">Advanced Study Notes &amp; Exhaustive Question Bank 100%</p>
+    </div>
+
+    <!-- INTRODUCTION -->
+    <div>
+        <h2 class="topic-heading">1. Introduction to Elements</h2>
+        <p style="font-size: 1.4em;">Everything around us is made up of different elements. Currently, there are <strong>118 chemical elements</strong> known (92 are naturally occurring, rest are synthetic). On the basis of their properties, all these elements can be broadly divided into two main groups: <span class="highlight-blue">Metals</span> and <span class="highlight-green">Non-Metals</span>. Elements showing properties of both are known as <span class="highlight-purple">Metalloids</span>.</p>
+        
+        <ul style="font-size: 1.3em; background-color: #f3f4f6; padding: 30px 50px; border-radius: 8px; border: 1px dashed #9ca3af;">
+            <li><span class="highlight-blue">Metals:</span> Elements that readily lose electrons to form positive ions (cations). They are <strong>electropositive</strong> in nature. Over 90 elements are metals. E.g., Iron, Aluminium, Gold.</li>
+            <li><span class="highlight-green">Non-metals:</span> Elements that gain electrons to form negative ions (anions). They are <strong>electronegative</strong> in nature. There are 22 non-metals (10 solids, 1 liquid, 11 gases). E.g., Oxygen, Carbon, Sulphur.</li>
+            <li><span class="highlight-purple">Metalloids:</span> Elements placed at the zig-zag border in the periodic table sharing properties of both. Examples: Boron (B), Silicon (Si), Germanium (Ge), Arsenic (As), Antimony (Sb), Tellurium (Te), Polonium (Po).</li>
+        </ul>
+        
+        <h3 style="color: #1e3a8a; font-size: 1.8em;">Electronic Configuration Perspective</h3>
+        <p style="font-size: 1.4em;">The fundamental difference lies in their valence electrons:</p>
+        <table style="width: 100%;">
+            <tbody><tr><th>Element Type</th><th>Valence Electrons</th><th>Tendency</th><th>Ion Formed</th></tr>
+            <tr><td><strong>Metals</strong></td><td>1, 2, or 3</td><td>Lose electrons</td><td>Cations (Na<sup>+</sup>, Mg<sup>2+</sup>)</td></tr>
+            <tr><td><strong>Non-Metals</strong></td><td>4, 5, 6, 7, or 8</td><td>Gain or share electrons</td><td>Anions (Cl<sup>-</sup>, O<sup>2-</sup>)</td></tr>
+        </tbody></table>
+    </div>
+
+    <!-- TOPIC 1: PHYSICAL PROPERTIES -->
+    <div>
+        <h2 class="topic-heading">2. Physical Properties of Metals and Non-Metals</h2>
+        
+        <div class="image-container">
+            <img src="https://picsum.photos/seed/metals/800/400" alt="Metals and Non-metals visualization" referrerpolicy="no-referrer">
+            <p style="font-size: 1.2em; color: #6b7280; font-family: 'Segoe UI', sans-serif;">Figure 1: Metallic luster vs non-metallic dullness</p>
+        </div>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Property</th>
+                    <th>Metals</th>
+                    <th>Non-Metals</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><strong>State of Matter</strong></td>
+                    <td>Usually solid at room temperature. <br><span class="highlight-red">Exception:</span> Mercury (Hg) is liquid. Gallium (Ga) and Caesium (Cs) melt below 30°C.</td>
+                    <td>Exist in all three states (Solid, Liquid, Gas). <br><span class="highlight-red">Exception:</span> Bromine (Br) is the only liquid non-metal.</td>
+                </tr>
+                <tr>
+                    <td><strong>Malleability</strong></td>
+                    <td>Highly malleable (can be beaten into thin sheets). Gold (Au) and Silver (Ag) are most malleable.</td>
+                    <td>Non-malleable. They are generally <strong>brittle</strong> and break on hammering.</td>
+                </tr>
+                <tr>
+                    <td><strong>Ductility</strong></td>
+                    <td>Highly ductile (can be drawn into thin wires). Gold is the most ductile (2km wire from 1g).</td>
+                    <td>Non-ductile. Cannot be drawn into wires.</td>
+                </tr>
+                <tr>
+                    <td><strong>Hardness &amp; Tensile Strength</strong></td>
+                    <td>Usually hard with high tensile strength (can bear heavy loads). <br><span class="highlight-red">Exception:</span> Sodium, Potassium, Lithium are soft.</td>
+                    <td>Usually soft with low tensile strength. <br><span class="highlight-red">Exception:</span> Diamond (carbon) is the hardest naturally occurring substance.</td>
+                </tr>
+                <tr>
+                    <td><strong>Density</strong></td>
+                    <td>High density. <br><span class="highlight-red">Exception:</span> Na and K have low densities. Osmium has the highest density.</td>
+                    <td>Usually low densities.</td>
+                </tr>
+                <tr>
+                    <td><strong>Melting &amp; Boiling Points</strong></td>
+                    <td>Generally high. Tungsten (W) has highest MP (~3422°C). <br><span class="highlight-red">Exception:</span> Ga, Cs, Na, K, Hg.</td>
+                    <td>Generally low. <br><span class="highlight-red">Exception:</span> Diamond and Graphite have very high melting points.</td>
+                </tr>
+                <tr>
+                    <td><strong>Conduction of Heat &amp; Electricity</strong></td>
+                    <td>Good conductors. Ag and Cu are best. Pb and Hg are poor conductors.</td>
+                    <td>Poor conductors (Insulators). <br><span class="highlight-red">Exception:</span> Graphite is an excellent conductor of electricity.</td>
+                </tr>
+                <tr>
+                    <td><strong>Lustre</strong></td>
+                    <td>Possess metallic lustre (shiny surface).</td>
+                    <td>Non-lustrous (dull appearance). <br><span class="highlight-red">Exception:</span> Iodine and Diamond are highly lustrous.</td>
+                </tr>
+                <tr>
+                    <td><strong>Sonorous Nature</strong></td>
+                    <td>Sonorous (produce a ringing sound).</td>
+                    <td>Non-sonorous.</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <!-- Questions on Physical Properties -->
+        <h3 style="color: #047857; margin-top: 30px; font-size: 2em;">Extracted Questions &amp; Answers: Physical Properties</h3>
+        
+        <div class="question">Q1. Which of the following metal has highest melting point? <br> (a) Copper &nbsp;&nbsp; (b) Silver &nbsp;&nbsp; (c) Sodium &nbsp;&nbsp; (d) Tungsten</div>
+        <div class="answer">Answer: (d) Tungsten. Tungsten has the highest melting point among the metals (approx 3422 °C), making it ideal for bulb filaments.</div>
+
+        <div class="question">Q2. Which of the following metal is liquid at ordinary temperature?<br> (a) Aluminium &nbsp;&nbsp; (b) Mercury &nbsp;&nbsp; (c) Magnesium &nbsp;&nbsp; (d) Potassium</div>
+        <div class="answer">Answer: (b) Mercury. It is the only metal liquid at room temperature.</div>
+
+        <div class="question">Q3. Which of the following is a non-metal but is lustrous?<br> (a) Iodine &nbsp;&nbsp; (b) Mercury &nbsp;&nbsp; (c) Carbon &nbsp;&nbsp; (d) Fluorine</div>
+        <div class="answer">Answer: (a) Iodine. Iodine crystals possess a bright, shiny surface (lustre).</div>
+
+        <div class="question">Q4. The poorest conductor of heat among metals is:<br> (a) Lead &nbsp;&nbsp; (b) Mercury &nbsp;&nbsp; (c) Calcium &nbsp;&nbsp; (d) Sodium</div>
+        <div class="answer">Answer: (a) Lead. Lead and mercury are comparatively poor conductors of heat, but lead is the poorest.</div>
+
+        <div class="question">Q4B. Why are hot water tanks made of copper and not steel (an alloy of iron)? Give reason.</div>
+        <div class="answer">Answer: Copper does not react with cold water, hot water, or steam. However, iron (the main constituent of steel) reacts with steam. If hot water tanks are made of steel, the iron would slowly react with the steam formed from hot water, corroding the tank. Also, copper is a much better conductor of heat than steel.</div>
+
+        <div class="question">Q5. Give one example of each of:<br> (i) A metal which is so soft that it can be cut with a knife and a non-metal which is the hardest substance.<br> (ii) A metal and a non-metal which exist as liquid at room temperature.</div>
+        <div class="answer">Answer:<br> (i) Soft metal: Sodium (Na), Potassium (K), or Lithium (Li). Hardest non-metal: Diamond (Carbon allotrope).<br> (ii) Liquid metal: Mercury (Hg). Liquid non-metal: Bromine (Br).</div>
+
+        <div class="question">Q6. Name the two metals from the following that will melt at body temperature (37°C)? Gallium, Magnesium, Caesium, Aluminium.</div>
+        <div class="answer">Answer: Gallium (Ga) and Caesium (Cs). They have extremely low melting points and will melt if kept on the palm of your hand.</div>
+
+        <div class="question">Q7. Give reasons for the following:<br> (a) School bells are made up of metals.<br> (b) Electric wires are made up of copper.<br> (c) Electric wires are coated with plastic (PVC).</div>
+        <div class="answer">Answer:<br> (a) Metals are sonorous in nature, i.e., they produce a ringing sound when struck.<br> (b) Copper is highly ductile and an excellent conductor of electricity with low resistance.<br> (c) Plastic (Polyvinyl Chloride - PVC) is an insulator, which protects us from electric shocks and prevents short circuits.</div>
+
+        <div class="question">Q8. State any five physical properties of metals and five physical properties of non-metals.</div>
+        <div class="answer">Answer:<br> <strong>Metals:</strong> (i) Malleable (ii) Ductile (iii) Good conductors of heat &amp; electricity (iv) Lustrous (v) Generally hard solids with high density.<br> <strong>Non-metals:</strong> (i) Non-malleable (brittle) (ii) Non-ductile (iii) Bad conductors of heat &amp; electricity (iv) Non-lustrous (dull) (v) Generally soft solids or gases with low density.</div>
+        
+        <div class="question">Q8B. Carbon is a non-metal. It exists in different forms. What are these different forms called? Name the form which is a good conductor of electricity.</div>
+        <div class="answer">Answer: The different forms of carbon are called <strong>Allotropes</strong>. The three main allotropes are Diamond, Graphite, and Buckminsterfullerene. <strong>Graphite</strong> is the allotrope which is a very good conductor of electricity due to the presence of free (delocalized) electrons.</div>
+
+        <div class="question">Q8C. What is meant by malleability and ductility? Name two metals which are highly malleable and ductile.</div>
+        <div class="answer">Answer:<br><strong>Malleability:</strong> The property by which a substance can be beaten into very thin sheets without breaking.<br><strong>Ductility:</strong> The property by which a substance can be drawn into thin wires.<br>Gold (Au) and Silver (Ag) are the most malleable and ductile metals known.</div>
+
+        <div class="question">Q8D. (NCERT) You are given a hammer, a battery, a bulb, wires and a switch. (a) How could you use them to distinguish between samples of metals and non-metals? (b) Assess the usefulness of these tests in distinguishing between metals and non-metals.</div>
+        <div class="answer">Answer:<br><strong>(a)</strong> <em>With a hammer:</em> Strike the given sample. If it is flattened into a thin sheet (malleable), it is a metal. If it breaks into pieces (brittle), it is a non-metal. <br><em>With battery, bulb, wires, switch:</em> Connect the components to make an electrical circuit. Place the sample between the free ends of the wires. If the bulb glows, the sample conducts electricity, proving it is a metal. If it doesn't glow, it is a non-metal.<br><strong>(b)</strong> These tests are highly useful for a basic physical distinction. However, exceptions exist (e.g., Graphite is a non-metal but conducts electricity; Sodium is a metal but isn't highly malleable and breaks easily), meaning chemical tests are ultimately required for 100% confirmation.</div>
+    </div>
+
+    <!-- TOPIC 2: CHEMICAL PROPERTIES OF METALS -->
+    <div>
+        <h2 class="topic-heading">3. Chemical Properties of Metals</h2>
+        
+        <h3 style="color: #1e3a8a; font-size: 1.8em;">A. Reaction of Metals with Oxygen (Combustion)</h3>
+        <p style="font-size: 1.3em;">Metals react with oxygen to form <strong>metal oxides</strong>. Most metal oxides are <strong>basic</strong> in nature (they turn red litmus blue). Alkali metal oxides (Na<sub>2</sub>O, K<sub>2</sub>O) dissolve in water to form strong bases called alkalis.</p>
+        <ul style="font-size: 1.3em;">
+            <li><strong>Sodium &amp; Potassium:</strong> React vigorously with oxygen even at room temperature and catch fire. They are stored immersed in kerosene oil. <br><code>4Na + O<sub>2</sub> → 2Na<sub>2</sub>O</code> | <code>Na<sub>2</sub>O + H<sub>2</sub>O → 2NaOH</code></li>
+            <li><strong>Magnesium:</strong> Burns in air with a dazzling white flame. <br><code>2Mg + O<sub>2</sub> → 2MgO</code></li>
+            <li><strong>Aluminium &amp; Zinc:</strong> React slowly at room temperature, forming a protective oxide layer that prevents further oxidation (Self-protecting metals). <br><code>4Al + 3O<sub>2</sub> → 2Al<sub>2</sub>O<sub>3</sub></code></li>
+            <li><strong>Iron &amp; Copper:</strong> Do not burn in air. Iron filings burn vigorously. Copper gets coated with a black layer of Copper (II) oxide.<br><code>3Fe + 2O<sub>2</sub> → Fe<sub>3</sub>O<sub>4</sub> (Iron II, III oxide)</code> | <code>2Cu + O<sub>2</sub> → 2CuO</code></li>
+            <li><strong>Silver, Gold &amp; Platinum:</strong> Do not react with oxygen even at very high temperatures.</li>
+        </ul>
+
+        <div style="background-color: #fef3c7; padding: 30px; border-radius: 8px; border-left: 8px solid #059669; margin: 30px 0; font-size: 1.2em;">
+            <h4 style="margin-top: 0; color: #065f46; font-size: 1.5em; font-family: 'Segoe UI', sans-serif;">Amphoteric Oxides (Advanced Concept)</h4>
+            <p>Metal oxides which show both acidic as well as basic behaviour are known as amphoteric oxides. They react with both acids and bases to produce salt and water. <strong>Examples: Aluminium Oxide (Al<sub>2</sub>O<sub>3</sub>), Zinc Oxide (ZnO), and Lead Oxide (PbO).</strong></p>
+            <p><strong>Reaction of Al<sub>2</sub>O<sub>3</sub> as a Base (with acid):</strong><br><code>Al<sub>2</sub>O<sub>3</sub> + 6HCl → 2AlCl<sub>3</sub> (Aluminium Chloride) + 3H<sub>2</sub>O</code></p>
+            <p><strong>Reaction of Al<sub>2</sub>O<sub>3</sub> as an Acid (with base):</strong><br><code>Al<sub>2</sub>O<sub>3</sub> + 2NaOH → 2NaAlO<sub>2</sub> (Sodium aluminate) + H<sub>2</sub>O</code></p>
+            <p><strong>Reaction of ZnO:</strong><br><code>ZnO + 2HCl → ZnCl<sub>2</sub> + H<sub>2</sub>O</code> <br><code>ZnO + 2NaOH → Na<sub>2</sub>ZnO<sub>2</sub> (Sodium zincate) + H<sub>2</sub>O</code></p>
+        </div>
+
+        <h3 style="color: #1e3a8a; font-size: 1.8em;">B. Reaction of Metals with Water</h3>
+        <p style="font-size: 1.3em;">Metals react with water to produce metal oxide/hydroxide and Hydrogen gas. Reactivity depends strictly on the metal's position in the reactivity series.</p>
+        <ul style="font-size: 1.3em;">
+            <li><strong>Cold Water:</strong> Na, K, and Ca. Na and K react violently and exothermically, catching fire. Ca reacts less violently, and the hydrogen bubbles stick to its surface, causing it to float.<br><code>2K + 2H<sub>2</sub>O → 2KOH + H<sub>2</sub> ↑ + Heat</code><br><code>Ca + 2H<sub>2</sub>O → Ca(OH)<sub>2</sub> + H<sub>2</sub> ↑</code></li>
+            <li><strong>Hot Water:</strong> Magnesium (Mg) reacts with hot water to form magnesium hydroxide and hydrogen. It also floats due to H<sub>2</sub> bubbles.<br><code>Mg + 2H<sub>2</sub>O(hot) → Mg(OH)<sub>2</sub> + H<sub>2</sub> ↑</code></li>
+            <li><strong>Steam:</strong> Al, Zn, and Fe do not react with liquid water, but react with steam to form metal oxides and hydrogen gas.<br><code>2Al + 3H<sub>2</sub>O(g) → Al<sub>2</sub>O<sub>3</sub> + 3H<sub>2</sub> ↑</code><br><code>3Fe + 4H<sub>2</sub>O(g) → Fe<sub>3</sub>O<sub>4</sub> + 4H<sub>2</sub> ↑</code></li>
+            <li><strong>No Reaction:</strong> Pb, Cu, Ag, Au do not react with water under any condition.</li>
+        </ul>
+
+        <div class="image-container">
+            <!-- SVG Diagram for Action of Steam on Iron -->
+            <svg width="600" height="300" viewBox="0 0 600 300" style="background-color: #f8fafc; border: 3px solid #cbd5e1; border-radius: 12px; box-shadow: 0 10px 20px rgba(0,0,0,0.15);">
+                <text x="300" y="30" font-family="'Segoe UI', sans-serif" font-size="20" font-weight="bold" text-anchor="middle" fill="#333">Action of Steam on Iron</text>
+                
+                <!-- Burner -->
+                <rect x="50" y="230" width="40" height="50" fill="#64748b"></rect>
+                <path d="M 55 230 Q 70 190 85 230" fill="#ef4444"></path>
+                <path d="M 60 230 Q 70 200 80 230" fill="#facc15"></path>
+                
+                <!-- Boiling Tube -->
+                <path d="M 40 180 L 250 180 Q 260 180 260 170 L 260 130 Q 260 120 250 120 L 40 120 Q 30 120 30 130 L 30 170 Q 30 180 40 180 Z" fill="rgba(255, 255, 255, 0.7)" stroke="#333" stroke-width="3"></path>
+                
+                <!-- Glass Wool -->
+                <ellipse cx="60" cy="150" rx="20" ry="25" fill="#bae6fd" stroke="#0284c7" stroke-width="2"></ellipse>
+                <text x="60" y="105" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="bold" text-anchor="middle">Glass wool</text>
+                <text x="60" y="118" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="bold" text-anchor="middle">soaked in water</text>
+
+                <!-- Metal Sample -->
+                <circle cx="160" cy="165" r="5" fill="#475569"></circle>
+                <circle cx="170" cy="160" r="6" fill="#475569"></circle>
+                <circle cx="150" cy="162" r="4" fill="#475569"></circle>
+                <circle cx="180" cy="165" r="5" fill="#475569"></circle>
+                <text x="165" y="110" font-family="'Segoe UI', sans-serif" font-size="14" font-weight="bold" text-anchor="middle">Metal Sample</text>
+                <text x="165" y="125" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="bold" text-anchor="middle">(Iron / Zn / Al)</text>
+
+                <!-- Cork -->
+                <rect x="250" y="125" width="20" height="50" fill="#d97706"></rect>
+
+                <!-- Delivery Tube -->
+                <path d="M 260 150 L 350 150 L 350 260 L 420 260 L 420 210" fill="none" stroke="#64748b" stroke-width="6"></path>
+                <path d="M 260 150 L 350 150 L 350 260 L 420 260 L 420 210" fill="none" stroke="#e2e8f0" stroke-width="2"></path>
+
+                <!-- Stand -->
+                <rect x="200" y="200" width="10" height="90" fill="#333"></rect>
+                <rect x="170" y="280" width="70" height="10" fill="#333"></rect>
+                <path d="M 190 200 L 220 180 L 230 185 L 200 205 Z" fill="#666"></path>
+
+                <!-- Trough and Water -->
+                <path d="M 380 200 L 380 280 L 580 280 L 580 200" fill="none" stroke="#333" stroke-width="4"></path>
+                <path d="M 382 230 L 578 230 L 578 278 L 382 278 Z" fill="rgba(56, 189, 248, 0.4)"></path>
+                <text x="530" y="260" font-family="'Segoe UI', sans-serif" font-size="14" font-weight="bold" text-anchor="middle">Water</text>
+
+                <!-- Inverted Test Tube -->
+                <path d="M 400 250 L 400 90 Q 400 70 420 70 Q 440 70 440 90 L 440 250" fill="none" stroke="#333" stroke-width="3"></path>
+                <path d="M 402 180 L 438 180 L 438 250 L 402 250 Z" fill="rgba(56, 189, 248, 0.4)"></path>
+
+                <!-- Hydrogen Bubbles -->
+                <circle cx="420" cy="205" r="4" fill="#fff"></circle>
+                <circle cx="410" cy="190" r="3" fill="#fff"></circle>
+                <circle cx="430" cy="180" r="4" fill="#fff"></circle>
+                <circle cx="415" cy="160" r="3" fill="#fff"></circle>
+                <circle cx="425" cy="150" r="5" fill="#fff"></circle>
+                <text x="470" y="110" font-family="'Segoe UI', sans-serif" font-size="14" font-weight="bold" text-anchor="middle" fill="#dc2626">Hydrogen Gas</text>
+                <path d="M 430 110 L 415 110" stroke="#dc2626" stroke-width="2" marker-end="url(#arrow-red)"></path>
+                <defs>
+                    <marker id="arrow-red" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto">
+                        <path d="M0,0 L0,6 L9,3 z" fill="#dc2626"></path>
+                    </marker>
+                </defs>
+            </svg>
+        </div>
+
+        <h3 style="color: #1e3a8a; font-size: 1.8em;">C. Reaction of Metals with Dilute Acids</h3>
+        <p style="font-size: 1.3em;">Metals above hydrogen in the reactivity series displace hydrogen from dilute acids (HCl, H<sub>2</sub>SO<sub>4</sub>) to form a metal salt and Hydrogen gas.</p>
+        <p style="font-size: 1.3em;"><code>Metal + Dilute Acid → Metal Salt + Hydrogen</code></p>
+        <p style="font-size: 1.3em;"><code>Zn + H<sub>2</sub>SO<sub>4</sub>(dil) → ZnSO<sub>4</sub> + H<sub>2</sub> ↑</code></p>
+        <p style="font-size: 1.3em;"><code>2Al + 6HCl(dil) → 2AlCl<sub>3</sub> + 3H<sub>2</sub> ↑</code></p>
+        
+        <div style="background-color: #fee2e2; padding: 30px; border-radius: 8px; border-left: 8px solid #b91c1c; margin: 30px 0; font-size: 1.2em;">
+            <h4 style="margin-top: 0; color: #991b1b; font-size: 1.5em; font-family: 'Segoe UI', sans-serif;">The Nitric Acid (HNO<sub>3</sub>) Exception</h4>
+            <p>Hydrogen gas is <strong>not</strong> evolved when a metal reacts with dilute nitric acid. This is because HNO<sub>3</sub> is a <strong>strong oxidising agent</strong>. It immediately oxidises the produced hydrogen gas into water (H<sub>2</sub>O) and itself gets reduced to nitrogen oxides (N<sub>2</sub>O, NO, or NO<sub>2</sub>).</p>
+            <p><strong>Exceptions to the exception:</strong> Magnesium (Mg) and Manganese (Mn) react with <em>very dilute</em> HNO<sub>3</sub> (1-5%) to evolve hydrogen gas.<br><code>Mg + 2HNO<sub>3</sub>(very dil) → Mg(NO<sub>3</sub>)<sub>2</sub> + H<sub>2</sub> ↑</code></p>
+        </div>
+
+        <h3 style="color: #1e3a8a; font-size: 1.8em;">D. Reaction of Metals with Chlorine and Hydrogen</h3>
+        <ul style="font-size: 1.3em;">
+            <li><strong>With Chlorine:</strong> Metals react with chlorine to form <strong>ionic chlorides</strong>. <br><code>2Na + Cl<sub>2</sub> → 2NaCl</code></li>
+            <li><strong>With Hydrogen:</strong> Only a few highly reactive metals (Na, K, Ca, Mg) react with hydrogen to form <strong>ionic hydrides</strong>. <br><code>2Na + H<sub>2</sub> → 2NaH (Sodium Hydride)</code></li>
+        </ul>
+
+        <h3 style="color: #1e3a8a; font-size: 1.8em;">E. Aqua Regia (Royal Water)</h3>
+        <p style="font-size: 1.3em;">A highly corrosive, fuming liquid consisting of a freshly prepared mixture of <strong>Concentrated Hydrochloric acid (HCl)</strong> and <strong>Concentrated Nitric acid (HNO<sub>3</sub>)</strong> in a ratio of <strong>3 : 1</strong>. It is one of the few reagents capable of dissolving noble metals like Gold (Au) and Platinum (Pt).</p>
+
+        <!-- Questions on Chemical Properties of Metals -->
+        <h3 style="color: #047857; margin-top: 30px; font-size: 2em;">Extracted Questions &amp; Answers: Chemical Properties of Metals</h3>
+
+        <div class="question">Q9. Why is sodium kept immersed in kerosene oil?</div>
+        <div class="answer">Answer: Sodium is a highly reactive metal. It reacts vigorously with oxygen, moisture, and carbon dioxide present in the air at room temperature. The reaction is highly exothermic and catches fire. To prevent accidental fires and its reaction with air and water, it is kept immersed in kerosene oil (which contains no oxygen or moisture).</div>
+
+        <div class="question">Q10. Explain why calcium metal after reacting with water starts floating on its surface. Write the chemical equation for the reaction. Name one more metal that starts floating after some time when immersed in water.</div>
+        <div class="answer">Answer: The reaction of calcium with cold water is less violent, and the heat evolved is not sufficient for hydrogen to catch fire. Calcium starts floating because the bubbles of hydrogen gas formed stick to the surface of the metal, making it lighter and buoyant.<br><code>Ca(s) + 2H<sub>2</sub>O(l) → Ca(OH)<sub>2</sub>(aq) + H<sub>2</sub>(g)</code><br>Another metal that floats is Magnesium (Mg), which reacts similarly with hot water.</div>
+
+        <div class="question">Q11. What are amphoteric oxides? Give two examples of amphoteric oxides and write their chemical equations reacting with an acid and a base.</div>
+        <div class="answer">Answer: Metal oxides that exhibit both acidic and basic behaviors by reacting with both acids and alkalis to produce salt and water are called amphoteric oxides. Examples: Aluminium oxide (Al<sub>2</sub>O<sub>3</sub>) and Zinc oxide (ZnO).<br><em>Aluminium Oxide:</em><br>Reaction with Acid: <code>Al<sub>2</sub>O<sub>3</sub> + 6HCl → 2AlCl<sub>3</sub> + 3H<sub>2</sub>O</code><br>Reaction with Base: <code>Al<sub>2</sub>O<sub>3</sub> + 2NaOH → 2NaAlO<sub>2</sub> + H<sub>2</sub>O</code></div>
+
+        <div class="question">Q12. Why does a metal not release H<sub>2</sub> gas on reacting with dilute nitric acid? Name two metals which do.</div>
+        <div class="answer">Answer: Nitric acid (HNO<sub>3</sub>) is a strong oxidising agent. It oxidises the H<sub>2</sub> gas produced during the reaction into water (H<sub>2</sub>O) and itself gets reduced to nitrogen oxides (N<sub>2</sub>O, NO, or NO<sub>2</sub>). The two metals that react with very dilute HNO<sub>3</sub> (5%) to evolve hydrogen gas are Magnesium (Mg) and Manganese (Mn).</div>
+
+        <div class="question">Q13. From amongst the metals sodium, calcium, aluminium, copper, and magnesium, name the metal:<br>(i) which reacts with water only on boiling, and<br>(ii) another which does not react even with steam.</div>
+        <div class="answer">Answer: (i) Magnesium (reacts with hot/boiling water). (ii) Copper (does not react with water or steam at all).</div>
+
+        <div class="question">Q14. A man went door to door posing as a goldsmith. He promised to bring back the glitter of old and dull gold ornaments. An unsuspecting lady gave a set of gold bangles to him which he dipped in a particular solution. The bangles sparkled like new but their weight was reduced drastically. Can you play the detective to find out the nature of the solution he had used?</div>
+        <div class="answer">Answer: The solution he used was <strong>Aqua Regia</strong>. Aqua regia is a freshly prepared mixture of concentrated hydrochloric acid and concentrated nitric acid in a 3:1 ratio. It is a highly corrosive liquid capable of dissolving gold. By dipping the bangles, a significant outer layer of gold dissolved into the liquid, restoring the inner shine but drastically reducing the weight.</div>
+
+        <div class="question">Q14B. Aluminium is a highly reactive metal, yet it is used to make utensils for cooking. Give reason.</div>
+        <div class="answer">Answer: Aluminium is highly reactive, but when it is exposed to air, it forms a thin, tough, and non-flaking layer of Aluminium Oxide (Al<sub>2</sub>O<sub>3</sub>) on its surface. This layer is very stable and prevents the metal underneath from further reacting with oxygen, water, or food (Self-protecting mechanism). Additionally, it is a very good conductor of heat, making it ideal for cooking utensils.</div>
+
+        <div class="question">Q14C. An element reacts with oxygen to form an oxide which dissolves in dilute hydrochloric acid. The oxide also turns red litmus blue. Is the element a metal or a non-metal? Explain.</div>
+        <div class="answer">Answer: The element is a <strong>metal</strong>. Since the oxide turns red litmus blue, it indicates that the oxide is basic in nature. Metals react with oxygen to form basic oxides. Basic oxides neutralize acids (like HCl) to form salt and water, hence it dissolves in dilute HCl.</div>
+
+        <div class="question">Q14D. Why is it advised not to keep sour substances like curd in copper or brass vessels?</div>
+        <div class="answer">Answer: Sour substances contain natural acids (like lactic acid in curd). These acids react with metals like copper and brass to form toxic metallic salts, which can cause food poisoning and are harmful to human health.</div>
+
+        <div class="question">Q14E. Name two metals which will displace hydrogen from dilute acids, and two metals which will not.</div>
+        <div class="answer">Answer: Metals that displace hydrogen: Zinc (Zn) and Magnesium (Mg) (Because they are above Hydrogen in the reactivity series). Metals that will not displace hydrogen: Copper (Cu) and Silver (Ag) (Because they are below Hydrogen in the reactivity series).</div>
+    </div>
+
+    <!-- TOPIC 3: CHEMICAL PROPERTIES OF NON-METALS -->
+    <div>
+        <h2 class="topic-heading">4. Chemical Properties of Non-Metals</h2>
+        
+        <p style="font-size: 1.3em;">Non-metals are electronegative elements that gain electrons to form anions. Consequently, their chemical properties differ vastly from metals.</p>
+        <ul style="font-size: 1.3em;">
+            <li><strong>Reaction with Oxygen:</strong> Non-metals react with oxygen to form <strong>acidic or neutral oxides</strong>. They share electrons to form covalent bonds.<br>
+                <em>Acidic Oxides:</em> Dissolve in water to form acids and turn blue litmus red. E.g., Carbon dioxide (CO<sub>2</sub>), Sulphur dioxide (SO<sub>2</sub>).<br>
+                <code>C + O<sub>2</sub> → CO<sub>2</sub></code> | <code>CO<sub>2</sub> + H<sub>2</sub>O → H<sub>2</sub>CO<sub>3</sub> (Carbonic acid)</code><br>
+                <code>S + O<sub>2</sub> → SO<sub>2</sub></code> | <code>SO<sub>2</sub> + H<sub>2</sub>O → H<sub>2</sub>SO<sub>3</sub> (Sulphurous acid)</code><br>
+                <em>Neutral Oxides:</em> Do not form acids or bases. E.g., Carbon monoxide (CO), Water (H<sub>2</sub>O), Nitrous oxide (N<sub>2</sub>O), Nitric oxide (NO).
+            </li>
+            <li><strong>Reaction with Water:</strong> Non-metals do not react with water (or steam) to evolve hydrogen gas because they cannot give electrons to reduce hydrogen ions of water into hydrogen gas. Phosphorus is highly reactive in air and is stored under water to prevent combustion.</li>
+            <li><strong>Reaction with Dilute Acids:</strong> Non-metals do not react with dilute acids (HCl, H<sub>2</sub>SO<sub>4</sub>) for the same reason—they are electron acceptors and cannot displace hydrogen.</li>
+            <li><strong>Reaction with Chlorine:</strong> Non-metals react with chlorine to form <strong>covalent chlorides</strong> which are non-electrolytes (do not conduct electricity). (e.g., CCl<sub>4</sub>, PCl<sub>3</sub>).</li>
+            <li><strong>Reaction with Hydrogen:</strong> Non-metals react with hydrogen to form <strong>stable covalent hydrides</strong>. (e.g., NH<sub>3</sub>, H<sub>2</sub>S, CH<sub>4</sub>).</li>
+        </ul>
+
+        <!-- Questions on Non-metals -->
+        <h3 style="color: #047857; margin-top: 30px; font-size: 2em;">Extracted Questions &amp; Answers: Non-Metals</h3>
+
+        <div class="question">Q15. Why do non-metals not displace hydrogen from dilute acids?</div>
+        <div class="answer">Answer: Non-metals are electronegative elements (acceptors of electrons). To displace hydrogen from acids, electrons must be supplied to the H<sup>+</sup> ions of the acid to reduce them to H<sub>2</sub> gas. Since non-metals cannot donate electrons, they cannot displace hydrogen from dilute acids.</div>
+
+        <div class="question">Q16. Pratyush took sulphur powder on a spatula and heated it. He collected the gas evolved by inverting a test tube over it. <br>(a) What will be the action of gas on (i) dry litmus paper? (ii) moist litmus paper?<br>(b) Write a balanced chemical equation for the reaction.</div>
+        <div class="answer">Answer: When sulphur burns in air, it produces Sulphur dioxide (SO<sub>2</sub>) gas.<br>(a)(i) On dry litmus paper: No action (as water is required to form H+ ions).<br>(a)(ii) On moist litmus paper: It turns moist blue litmus paper red, because SO<sub>2</sub> is an acidic oxide and dissolves in water to form sulphurous acid.<br>(b) Equations: <code>S(s) + O<sub>2</sub>(g) → SO<sub>2</sub>(g)</code> <br><code>SO<sub>2</sub>(g) + H<sub>2</sub>O(l) → H<sub>2</sub>SO<sub>3</sub>(aq) (Sulphurous acid)</code></div>
+
+        <div class="question">Q17. Which of the following is an example of a neutral oxide?<br>(a) Fe<sub>2</sub>O<sub>3</sub> &nbsp;&nbsp; (b) Al<sub>2</sub>O<sub>3</sub> &nbsp;&nbsp; (c) CO &nbsp;&nbsp; (d) NO<sub>2</sub></div>
+        <div class="answer">Answer: (c) CO (Carbon monoxide). Neutral oxides (like CO, H<sub>2</sub>O, N<sub>2</sub>O) neither behave as acids nor bases.</div>
+        
+        <div class="question">Q17B. State the difference between the chemical properties of metals and non-metals on the basis of their oxides.</div>
+        <div class="answer">Answer: Metals react with oxygen to form <strong>basic oxides</strong> (e.g., Na<sub>2</sub>O, MgO), some of which are amphoteric (Al<sub>2</sub>O<sub>3</sub>). Non-metals react with oxygen to form <strong>acidic oxides</strong> (e.g., SO<sub>2</sub>, CO<sub>2</sub>) or <strong>neutral oxides</strong> (e.g., CO, H<sub>2</sub>O).</div>
+
+        <div class="question">Q17C. Phosphorus is a very reactive non-metal. How is it stored and why?</div>
+        <div class="answer">Answer: Phosphorus (specifically white phosphorus) is highly reactive and catches fire spontaneously when exposed to the air. Therefore, it is stored underwater to prevent its contact with atmospheric oxygen.</div>
+    </div>
+
+    <!-- TOPIC 4: REACTIVITY SERIES -->
+    <div>
+        <h2 class="topic-heading">5. Reactivity Series of Metals</h2>
+        
+        <p style="font-size: 1.3em;">The arrangement of metals in a vertical column in the order of their decreasing chemical reactivities is called the <strong>Reactivity Series</strong> (or Activity Series). The basis of reactivity is the tendency of metals to lose electrons. Metals at the top are the most reactive (most electropositive), while those at the bottom are the least reactive (noble metals).</p>
+
+        <div class="image-container">
+            <!-- SVG Diagram for Reactivity Series -->
+            <svg width="450" height="550" viewBox="0 0 450 550" style="background-color: #f8fafc; border: 3px solid #cbd5e1; border-radius: 12px; box-shadow: 0 10px 20px rgba(0,0,0,0.15);">
+                <defs>
+                    <linearGradient id="reactivityGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+                        <stop offset="0%" stop-color="#ef4444"></stop>
+                        <stop offset="50%" stop-color="#eab308"></stop>
+                        <stop offset="100%" stop-color="#3b82f6"></stop>
+                    </linearGradient>
+                </defs>
+                <text x="225" y="35" font-family="'Segoe UI', sans-serif" font-size="22" font-weight="bold" text-anchor="middle" fill="#1e3a8a">REACTIVITY SERIES</text>
+                <rect x="200" y="60" width="50" height="450" fill="url(#reactivityGrad)" rx="8"></rect>
+                
+                <!-- Elements -->
+                <text x="180" y="80" font-family="'Segoe UI', sans-serif" font-size="16" font-weight="bold" text-anchor="end" fill="#b91c1c">Potassium (K)</text>
+                <text x="180" y="110" font-family="'Segoe UI', sans-serif" font-size="16" font-weight="bold" text-anchor="end" fill="#b91c1c">Sodium (Na)</text>
+                <text x="180" y="140" font-family="'Segoe UI', sans-serif" font-size="16" font-weight="bold" text-anchor="end" fill="#b91c1c">Calcium (Ca)</text>
+                <text x="180" y="170" font-family="'Segoe UI', sans-serif" font-size="16" font-weight="bold" text-anchor="end" fill="#b91c1c">Magnesium (Mg)</text>
+                <text x="180" y="200" font-family="'Segoe UI', sans-serif" font-size="16" font-weight="bold" text-anchor="end" fill="#b91c1c">Aluminium (Al)</text>
+                
+                <text x="180" y="240" font-family="'Segoe UI', sans-serif" font-size="16" font-weight="bold" text-anchor="end" fill="#a16207">Zinc (Zn)</text>
+                <text x="180" y="270" font-family="'Segoe UI', sans-serif" font-size="16" font-weight="bold" text-anchor="end" fill="#a16207">Iron (Fe)</text>
+                <text x="180" y="300" font-family="'Segoe UI', sans-serif" font-size="16" font-weight="bold" text-anchor="end" fill="#a16207">Lead (Pb)</text>
+                
+                <text x="180" y="340" font-family="'Segoe UI', sans-serif" font-size="16" font-weight="bold" text-anchor="end" fill="#4b5563">[Hydrogen (H)]</text>
+                
+                <text x="180" y="380" font-family="'Segoe UI', sans-serif" font-size="16" font-weight="bold" text-anchor="end" fill="#1d4ed8">Copper (Cu)</text>
+                <text x="180" y="410" font-family="'Segoe UI', sans-serif" font-size="16" font-weight="bold" text-anchor="end" fill="#1d4ed8">Mercury (Hg)</text>
+                <text x="180" y="440" font-family="'Segoe UI', sans-serif" font-size="16" font-weight="bold" text-anchor="end" fill="#1d4ed8">Silver (Ag)</text>
+                <text x="180" y="470" font-family="'Segoe UI', sans-serif" font-size="16" font-weight="bold" text-anchor="end" fill="#1d4ed8">Gold (Au)</text>
+                <text x="180" y="500" font-family="'Segoe UI', sans-serif" font-size="16" font-weight="bold" text-anchor="end" fill="#1d4ed8">Platinum (Pt)</text>
+
+                <!-- Labels right -->
+                <text x="270" y="130" font-family="'Segoe UI', sans-serif" font-size="14" font-weight="bold" fill="#b91c1c">Most Reactive</text>
+                <path d="M 260 80 L 260 200" stroke="#b91c1c" stroke-width="2"></path>
+                <path d="M 260 80 L 250 90 M 260 80 L 270 90" stroke="#b91c1c" stroke-width="2" fill="none"></path>
+                
+                <text x="270" y="275" font-family="'Segoe UI', sans-serif" font-size="14" font-weight="bold" fill="#a16207">Reactivity</text>
+                <text x="270" y="295" font-family="'Segoe UI', sans-serif" font-size="14" font-weight="bold" fill="#a16207">Decreases</text>
+                <path d="M 260 210 L 260 490" stroke="#a16207" stroke-width="2"></path>
+                <path d="M 260 490 L 250 480 M 260 490 L 270 480" stroke="#a16207" stroke-width="2" fill="none"></path>
+
+                <text x="270" y="450" font-family="'Segoe UI', sans-serif" font-size="14" font-weight="bold" fill="#1d4ed8">Least Reactive</text>
+            </svg>
+        </div>
+
+        <p style="font-size: 1.3em;"><strong>Displacement Reactions:</strong> A more reactive metal displaces a less reactive metal from its aqueous salt solution.<br>
+        <code>Metal A + Salt Solution of B → Salt Solution of A + Metal B</code> (Only if A is above B in the series).</p>
+
+        <!-- Questions on Reactivity Series -->
+        <h3 style="color: #047857; margin-top: 30px; font-size: 2em;">Extracted Questions &amp; Answers: Reactivity Series &amp; Displacement</h3>
+
+        <div class="question">Q18. A student adds an equal amount of CuSO<sub>4</sub> in two beakers. He adds zinc in beaker P and silver in beaker Q. The student observes that the colour of the solution in beaker P changes while no change is observed in beaker Q. Which option arranges metals in correct increasing order of reactivity?<br>(a) Ag &lt; Zn &lt; Cu &nbsp;&nbsp; (b) Zn &lt; Cu &lt; Ag &nbsp;&nbsp; (c) Ag &lt; Cu &lt; Zn &nbsp;&nbsp; (d) Cu &lt; Ag &lt; Zn</div>
+        <div class="answer">Answer: (c) Ag &lt; Cu &lt; Zn. Zinc displaces Copper (so Zn &gt; Cu). Silver does not displace Copper (so Cu &gt; Ag). Therefore, Ag &lt; Cu &lt; Zn.</div>
+
+        <div class="question">Q19. What would you observe when zinc is added to a solution of iron(II) sulphate? Write the chemical reaction that takes place.</div>
+        <div class="answer">Answer: Zinc is more reactive than iron. Therefore, when zinc is added to a pale green solution of iron (II) sulphate, it displaces iron from the solution, forming colorless zinc sulphate, and grey iron metal is deposited.<br><code>Zn(s) + FeSO<sub>4</sub>(aq) [Pale green] → ZnSO<sub>4</sub>(aq) [Colorless] + Fe(s) [Grey]</code></div>
+
+        <div class="question">Q20. Samples of four metals A, B, C, and D were taken and added to the following solutions one by one. The results are tabulated below:<br>
+            <table style="width: 100%; border: 1px solid black; margin-top: 10px; font-family: 'Segoe UI', sans-serif;">
+                <tbody><tr><th>Metal</th><th>Iron(II) sulphate</th><th>Copper(II) sulphate</th><th>Zinc sulphate</th><th>Silver nitrate</th></tr>
+                <tr><td>A</td><td>No reaction</td><td>Displacement</td><td>-</td><td>-</td></tr>
+                <tr><td>B</td><td>Displacement</td><td>-</td><td>No reaction</td><td>-</td></tr>
+                <tr><td>C</td><td>No reaction</td><td>No reaction</td><td>No reaction</td><td>Displacement</td></tr>
+                <tr><td>D</td><td>No reaction</td><td>No reaction</td><td>No reaction</td><td>No reaction</td></tr>
+            </tbody></table>
+            (i) Which is the most reactive metal? (ii) What would you observe if B is added to copper (II) sulphate? (iii) Arrange A, B, C, D in decreasing order of reactivity.
+        </div>
+        <div class="answer">Answer:<br>(i) B is the most reactive metal (it displaces Fe, whereas A, C, D do not).<br>(ii) Since B displaces Fe, it is more reactive than Fe. Because Fe &gt; Cu, B is much more reactive than Cu. If B is added to Copper (II) sulphate, it will displace copper, and the blue color of the solution will fade.<br>(iii) Decreasing order of reactivity: B &gt; A &gt; C &gt; D. (B &gt; Fe. A &gt; Cu but A &lt; Fe. C &gt; Ag but C &lt; Cu. D &lt; Ag).</div>
+        
+        <div class="question">Q20B. What happens when a copper coin is kept immersed in silver nitrate solution for some time?</div>
+        <div class="answer">Answer: Copper is more reactive than silver (placed above Ag in reactivity series). Therefore, copper displaces silver from silver nitrate solution. The colorless solution of silver nitrate turns blue due to the formation of copper nitrate, and a greyish-white deposit of silver forms on the copper coin.<br><code>Cu(s) + 2AgNO<sub>3</sub>(aq) → Cu(NO<sub>3</sub>)<sub>2</sub>(aq) + 2Ag(s)</code></div>
+
+        <div class="question">Q20C. Can we store copper sulphate solution in an iron vessel? Why or why not?</div>
+        <div class="answer">Answer: No, we cannot store copper sulphate solution in an iron vessel. Iron is more reactive than copper. It will displace copper from the copper sulphate solution, forming iron sulphate, which will gradually destroy the iron vessel.</div>
+
+        <div class="question">Q20D. A highly reactive metal X reacts with water to catch fire. Identify X and write the equation.</div>
+        <div class="answer">Answer: The highly reactive metal X is Sodium (Na) or Potassium (K). They react violently with water to form alkalis and release hydrogen gas along with a massive amount of heat, which causes the hydrogen to catch fire.<br><code>2Na(s) + 2H<sub>2</sub>O(l) → 2NaOH(aq) + H<sub>2</sub>(g) + Heat energy</code></div>
+    </div>
+
+    <!-- TOPIC 5: IONIC COMPOUNDS -->
+    <div>
+        <h2 class="topic-heading">6. How do Metals and Non-Metals React? (Ionic vs Covalent)</h2>
+        
+        <p style="font-size: 1.3em;">Metals and non-metals react by the <strong>transfer of electrons</strong> from the metal atom to the non-metal atom. The metal loses electrons to achieve a stable octet (forming a positive <strong>cation</strong>), while the non-metal gains electrons to achieve a stable octet (forming a negative <strong>anion</strong>). The strong electrostatic force of attraction holding these oppositely charged ions together forms an <strong>Electrovalent or Ionic Bond</strong>.</p>
+        
+        <div class="image-container">
+            <!-- SVG Diagram for NaCl formation -->
+            <svg width="600" height="180" viewBox="0 0 600 180" style="background-color: #ffffff; border: 2px solid #cbd5e1; border-radius: 12px; box-shadow: 0 4px 6px rgba(0,0,0,0.1);">
+                <text x="300" y="30" font-family="'Segoe UI', sans-serif" font-size="20" font-weight="bold" text-anchor="middle" fill="#333">Formation of Sodium Chloride (NaCl)</text>
+                
+                <text x="100" y="90" font-family="'Segoe UI', sans-serif" font-size="28" font-weight="bold" fill="#2563eb">Na •</text>
+                <text x="100" y="120" font-family="'Segoe UI', sans-serif" font-size="16" fill="#666">(2, 8, 1)</text>
+
+                <text x="180" y="90" font-family="'Segoe UI', sans-serif" font-size="28" font-weight="bold" fill="#333">+</text>
+
+                <text x="250" y="90" font-family="'Segoe UI', sans-serif" font-size="28" font-weight="bold" fill="#059669">Cl</text>
+                <text x="245" y="70" font-family="'Segoe UI', sans-serif" font-size="20" fill="#059669">× ×</text>
+                <text x="280" y="90" font-family="'Segoe UI', sans-serif" font-size="20" fill="#059669">×</text>
+                <text x="230" y="90" font-family="'Segoe UI', sans-serif" font-size="20" fill="#059669">×</text>
+                <text x="245" y="110" font-family="'Segoe UI', sans-serif" font-size="20" fill="#059669">× ×</text>
+                <text x="295" y="90" font-family="'Segoe UI', sans-serif" font-size="20" fill="#059669">×</text>
+                <text x="250" y="120" font-family="'Segoe UI', sans-serif" font-size="16" fill="#666">(2, 8, 7)</text>
+
+                <path d="M 150 75 Q 200 30 280 65" fill="none" stroke="#dc2626" stroke-width="3" stroke-dasharray="5,5" marker-end="url(#arrow)"></path>
+                <defs>
+                    <marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto">
+                        <path d="M0,0 L0,6 L9,3 z" fill="#dc2626"></path>
+                    </marker>
+                </defs>
+
+                <text x="340" y="90" font-family="'Segoe UI', sans-serif" font-size="28" font-weight="bold" fill="#333">→</text>
+
+                <text x="400" y="90" font-family="'Segoe UI', sans-serif" font-size="28" font-weight="bold" fill="#2563eb">[ Na ]</text></svg><sup>+</sup>
+                <text x="410" y="120" font-family="'Segoe UI', sans-serif" font-size="16" fill="#666">(2, 8)</text>
+
+                <text x="500" y="90" font-family="'Segoe UI', sans-serif" font-size="28" font-weight="bold" fill="#059669">[ Cl ]<sup>−</sup></text>
+                <text x="495" y="70" font-family="'Segoe UI', sans-serif" font-size="20" fill="#059669">× ×</text>
+                <text x="530" y="90" font-family="'Segoe UI', sans-serif" font-size="20" fill="#dc2626">•</text>
+                <text x="545" y="90" font-family="'Segoe UI', sans-serif" font-size="20" fill="#059669">×</text>
+                <text x="480" y="90" font-family="'Segoe UI', sans-serif" font-size="20" fill="#059669">×</text>
+                <text x="495" y="110" font-family="'Segoe UI', sans-serif" font-size="20" fill="#059669">× ×</text>
+                <text x="510" y="120" font-family="'Segoe UI', sans-serif" font-size="16" fill="#666">(2, 8, 8)</text>
+            
+        </div>
+
+        <h3 style="color: #1e3a8a; font-size: 1.8em;">Properties of Ionic Compounds</h3>
+        <ol style="font-size: 1.3em;">
+            <li><strong>Physical Nature:</strong> Solid and somewhat hard due to the strong electrostatic force of attraction between the oppositely charged ions. They are generally <strong>brittle</strong> and break into pieces when pressure is applied.</li>
+            <li><strong>Melting and Boiling Points:</strong> Very high melting and boiling points because a considerable amount of heat energy is required to break the strong inter-ionic lattice attraction.</li>
+            <li><strong>Solubility:</strong> Generally soluble in polar solvents like water, and insoluble in non-polar organic solvents like kerosene, petrol, benzene, and ether.</li>
+            <li><strong>Conduction of Electricity:</strong> Solid ionic compounds act as insulators because ions are rigidly held in the crystal lattice and cannot move. However, in the <strong>molten state</strong> or <strong>aqueous solution</strong>, the crystal structure breaks down, and ions become free to move and conduct electricity.</li>
+        </ol>
+
+        <!-- Questions on Ionic Compounds -->
+        <h3 style="color: #047857; margin-top: 30px; font-size: 2em;">Extracted Questions &amp; Answers: Ionic Compounds</h3>
+
+        <div class="question">Q21. Explain the following: Sodium chloride is an ionic compound which does not conduct electricity in solid state whereas it does conduct electricity in molten state as well as in aqueous solution.</div>
+        <div class="answer">Answer: Sodium chloride (NaCl) is an ionic compound made of Na<sup>+</sup> and Cl<sup>−</sup> ions. In the solid state, it does not conduct electricity because the ions are held in fixed positions by strong electrostatic forces and are not free to move. In the molten state or aqueous solution, the lattice structure breaks, allowing the ions to become free and move towards opposite electrodes, which enables the conduction of electricity.</div>
+
+        <div class="question">Q22. Show the formation of Magnesium Chloride (MgCl<sub>2</sub>) and Magnesium Oxide (MgO) by transfer of electrons.</div>
+        <div class="answer">Answer: <br><strong>Formation of MgCl<sub>2</sub>:</strong> Magnesium (Z=12) has configuration 2, 8, 2. It loses 2 electrons to form Mg<sup>2+</sup>. Chlorine (Z=17) has configuration 2, 8, 7. Two chlorine atoms gain one electron each to form two Cl<sup>−</sup> ions.<br><code>Mg → Mg<sup>2+</sup> + 2e<sup>−</sup></code><br><code>2Cl + 2e<sup>−</sup> → 2Cl<sup>−</sup></code><br>Overall compound: <code>[Mg]<sup>2+</sup> [ :Cl: ]<sup>−</sup><sub>2</sub> → MgCl<sub>2</sub></code>.<br><br><strong>Formation of MgO:</strong> Magnesium (2, 8, 2) loses 2e<sup>-</sup>. Oxygen (Z=8; 2, 6) needs 2e<sup>-</sup> to complete its octet. Mg transfers both valence electrons to a single Oxygen atom.<br><code>Mg → Mg<sup>2+</sup> + 2e<sup>−</sup></code><br><code>O + 2e<sup>−</sup> → O<sup>2−</sup></code><br>Overall compound: <code>[Mg]<sup>2+</sup> [ :O: ]<sup>2−</sup> → MgO</code>.</div>
+
+        <div class="question">Q23. Which of the following is not an ionic compound?<br>(a) KCl &nbsp;&nbsp; (b) MgCl<sub>2</sub> &nbsp;&nbsp; (c) CCl<sub>4</sub> &nbsp;&nbsp; (d) NaCl</div>
+        <div class="answer">Answer: (c) CCl<sub>4</sub>. Carbon tetrachloride is a covalent compound formed by the sharing of electrons between non-metals, not by the transfer of electrons.</div>
+        
+        <div class="question">Q23B. Why do ionic compounds have high melting points?</div>
+        <div class="answer">Answer: Ionic compounds are formed by oppositely charged ions (cations and anions) held together by very strong electrostatic forces of attraction in a giant 3D lattice. To melt the compound, this massive intermolecular force must be broken down, which requires a substantial amount of heat energy. Hence, they have high melting points.</div>
+
+        <div class="question">Q23C. Write the electron-dot structure for sodium, oxygen and magnesium. Show the formation of Na<sub>2</sub>O by transfer of electrons. What are the ions present in this compound?</div>
+        <div class="answer">Answer:<br><strong>Electron-dot structures:</strong><br>Sodium (Na): Na• (Valence = 1) <br>Oxygen (O): :O: (Valence = 6) <br>Magnesium (Mg): Mg: (Valence = 2)<br><strong>Formation of Na<sub>2</sub>O:</strong> Oxygen requires 2 electrons to complete its octet. Each sodium atom provides 1 electron. Therefore, two sodium atoms transfer one electron each to one oxygen atom.<br><code>2 Na• + :O: → [Na]<sup>+</sup><sub>2</sub> [:O:]<sup>2−</sup></code><br>The ions present are Sodium ion (Na<sup>+</sup>) and Oxide ion (O<sup>2−</sup>).</div>
+
+        <div class="question">Q23D. What are the general properties of ionic compounds?</div>
+        <div class="answer">Answer: The properties are:<br> 1. They are usually hard, brittle, crystalline solids.<br> 2. They possess very high melting and boiling points.<br> 3. They are generally soluble in water but insoluble in organic solvents like petrol or kerosene.<br> 4. They conduct electricity only in the molten state or aqueous solution, not in the solid state.</div>
+
+        <div class="question">Q23E. Why are ionic compounds hard and brittle?</div>
+        <div class="answer">Answer: They are hard because of the strong electrostatic forces of attraction holding the oppositely charged ions tightly in a crystal lattice. They are brittle because when external pressure is applied, layers of like-charged ions are forced to align next to each other, causing strong electrostatic repulsion that shatters the crystal.</div>
+    </div>
+
+    <!-- TOPIC 6: OCCURRENCE & EXTRACTION -->
+    <div>
+        <h2 class="topic-heading">7. Occurrence and Extraction of Metals (Metallurgy)</h2>
+        
+        <div class="image-container">
+            <img src="https://picsum.photos/seed/mining/800/400" alt="Mining and Metallurgy" referrerpolicy="no-referrer">
+            <p style="font-size: 1.2em; color: #6b7280; font-family: 'Segoe UI', sans-serif;">Figure 2: Extraction of minerals from the Earth's crust</p>
+        </div>
+
+        <p style="font-size: 1.3em;"><span class="highlight-blue">Minerals:</span> Naturally occurring chemical substances in the earth's crust obtained by mining.<br>
+        <span class="highlight-green">Ores:</span> Minerals from which metals can be extracted conveniently and profitably. <em>All ores are minerals, but all minerals are not ores.</em><br>
+        <span class="highlight-purple">Gangue / Matrix:</span> Unwanted rocky, sandy, and earthy impurities associated with the ore.</p>
+
+        <h3 style="color: #1e3a8a; font-size: 1.8em;">Common Ores and Their Formulas</h3>
+        <table>
+            <tbody><tr><th>Metal</th><th>Ore Name</th><th>Chemical Formula</th></tr>
+            <tr><td>Aluminium (Al)</td><td>Bauxite</td><td>Al<sub>2</sub>O<sub>3</sub> · 2H<sub>2</sub>O</td></tr>
+            <tr><td>Iron (Fe)</td><td>Haematite / Magnetite</td><td>Fe<sub>2</sub>O<sub>3</sub> / Fe<sub>3</sub>O<sub>4</sub></td></tr>
+            <tr><td>Copper (Cu)</td><td>Copper Pyrite / Cuprite</td><td>CuFeS<sub>2</sub> / Cu<sub>2</sub>O</td></tr>
+            <tr><td>Zinc (Zn)</td><td>Zinc Blende / Calamine</td><td>ZnS / ZnCO<sub>3</sub></td></tr>
+            <tr><td>Mercury (Hg)</td><td>Cinnabar</td><td>HgS</td></tr>
+            <tr><td>Lead (Pb)</td><td>Galena</td><td>PbS</td></tr>
+        </tbody></table>
+
+        <h3 style="color: #1e3a8a; font-size: 1.8em;">Step 1: Enrichment/Concentration of Ores</h3>
+        <p style="font-size: 1.3em;">The removal of gangue from the ore prior to metal extraction. Methods used depend on physical/chemical differences between ore and gangue:</p>
+        <ul style="font-size: 1.3em;">
+            <li><strong>Hydraulic Washing (Gravity Separation):</strong> Based on density differences. Heavier ore particles settle, lighter gangue is washed away.</li>
+            <li><strong>Magnetic Separation:</strong> Used if either the ore or the gangue is magnetic (e.g., separating non-magnetic cassiterite from magnetic wolframite).</li>
+            <li><strong>Froth Floatation:</strong> Specifically used for <strong>sulphide ores</strong> (e.g., Zinc blende, Galena). Ore particles are wetted by pine oil and rise as froth; gangue is wetted by water and sinks.</li>
+            <li><strong>Leaching (Chemical separation):</strong> Ore is treated with a suitable reagent that dissolves the ore but not the impurities (e.g., Bayer's Process for Bauxite using NaOH).</li>
+        </ul>
+
+        <h3 style="color: #1e3a8a; font-size: 1.8em;">Step 2: Extraction of Metals (Based on Reactivity)</h3>
+        
+        <table>
+            <thead>
+                <tr>
+                    <th>Reactivity Category</th>
+                    <th>Metals</th>
+                    <th>Extraction Method</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><strong>Low Reactivity</strong> (Found in native state or as sulphides)</td>
+                    <td>Au, Ag, Hg, Cu</td>
+                    <td>Extracted by heating their sulphide ores in air alone (Roasting followed by auto-reduction).</td>
+                </tr>
+                <tr>
+                    <td><strong>Medium Reactivity</strong> (Found as oxides, sulphides, or carbonates)</td>
+                    <td>Zn, Fe, Pb</td>
+                    <td>First converted to oxides via Calcination or Roasting, then reduced using Carbon (Coke), Carbon Monoxide, or Aluminium (Thermite).</td>
+                </tr>
+                <tr>
+                    <td><strong>High Reactivity</strong> (Found as stable salts like chlorides/oxides)</td>
+                    <td>K, Na, Ca, Mg, Al</td>
+                    <td>Extracted strictly by <strong>Electrolytic Reduction</strong> of their molten salts. Carbon cannot reduce them due to their high affinity for oxygen.</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <div style="display: flex; gap: 20px; flex-wrap: wrap; margin-top: 20px;">
+            <div style="flex: 1; background-color: #f3f4f6; padding: 25px; border-radius: 8px; border: 2px solid #cbd5e1;">
+                <h4 style="margin-top: 0; color: #b91c1c; font-size: 1.6em; font-family: 'Segoe UI', sans-serif;">Calcination</h4>
+                <p style="font-size: 1.2em;">Process of heating <strong>Carbonate ores</strong> strongly in the <em>absence</em> or limited supply of air to convert them into metal oxides.</p>
+                <p style="font-size: 1.2em;"><code>ZnCO<sub>3</sub> (Calamine) → ZnO + CO<sub>2</sub> ↑</code></p>
+                <p style="font-size: 1.2em;">Used to drive out moisture and volatile impurities.</p>
+            </div>
+            <div style="flex: 1; background-color: #f3f4f6; padding: 25px; border-radius: 8px; border: 2px solid #cbd5e1;">
+                <h4 style="margin-top: 0; color: #b91c1c; font-size: 1.6em; font-family: 'Segoe UI', sans-serif;">Roasting</h4>
+                <p style="font-size: 1.2em;">Process of heating <strong>Sulphide ores</strong> strongly in the <em>presence</em> of excess air to convert them into metal oxides.</p>
+                <p style="font-size: 1.2em;"><code>2ZnS (Zinc blende) + 3O<sub>2</sub> → 2ZnO + 2SO<sub>2</sub> ↑</code></p>
+                <p style="font-size: 1.2em;">Sulphur dioxide gas is evolved.</p>
+            </div>
+        </div>
+
+        <div style="background-color: #fef3c7; padding: 30px; border-left: 8px solid #d97706; margin: 30px 0; font-size: 1.2em;">
+            <h4 style="margin-top: 0; color: #b45309; font-size: 1.5em; font-family: 'Segoe UI', sans-serif;">Thermite Reaction (Aluminothermy)</h4>
+            <p>A highly exothermic displacement reaction where highly reactive Aluminium powder is used to reduce oxides of metals like Iron or Manganese.</p>
+            <p><strong>Equation:</strong> <code>Fe<sub>2</sub>O<sub>3</sub>(s) + 2Al(s) → 2Fe(l) + Al<sub>2</sub>O<sub>3</sub>(s) + Heat</code></p>
+            <p>Because the heat evolved is so massive, iron is produced in the molten state. This molten iron is used directly for welding broken heavy iron objects, such as railway tracks or machine parts.</p>
+        </div>
+
+        <!-- Questions on Metallurgy -->
+        <h3 style="color: #047857; margin-top: 30px; font-size: 2em;">Extracted Questions &amp; Answers: Extraction of Metals</h3>
+
+        <div class="question">Q24. What is cinnabar? How is metal extracted from cinnabar? Explain briefly with equations.</div>
+        <div class="answer">Answer: Cinnabar is an ore of Mercury (HgS). Mercury is a metal of low reactivity. It is extracted by simply roasting the ore in the air.<br>Roasting: <code>2HgS(s) + 3O<sub>2</sub>(g) → 2HgO(s) + 2SO<sub>2</sub>(g)</code><br>Thermal Reduction: The produced HgO is thermally unstable and on further heating decomposes into mercury metal.<br><code>2HgO(s) → 2Hg(l) + O<sub>2</sub>(g)</code></div>
+
+        <div class="question">Q25. Differentiate between roasting and calcination. Explain the two with the help of suitable chemical equations. How is zinc extracted from its ore?</div>
+        <div class="answer">Answer: <br><strong>Calcination:</strong> Heating carbonate ores strongly in the absence of air. E.g., <code>ZnCO<sub>3</sub> → ZnO + CO<sub>2</sub></code>.<br><strong>Roasting:</strong> Heating sulphide ores strongly in the presence of air. E.g., <code>2ZnS + 3O<sub>2</sub> → 2ZnO + 2SO<sub>2</sub></code>.<br><strong>Extraction of Zinc:</strong> Zinc occurs as ZnS (Zinc blende) or ZnCO<sub>3</sub> (Calamine). It is first converted into Zinc Oxide (ZnO) via roasting or calcination (equations above). The ZnO is then reduced using Carbon (Coke) as a reducing agent.<br><code>ZnO(s) + C(s) → Zn(s) + CO(g)</code></div>
+
+        <div class="question">Q26. Why can metals like Na, K, Ca and Mg never be found in their free state in nature? How are they extracted?</div>
+        <div class="answer">Answer: These metals are placed at the very top of the reactivity series, meaning they are extremely reactive. They readily combine with oxygen, sulphur, or halogens in nature to form stable compounds, so they never exist freely. They cannot be reduced by carbon because they have a higher affinity for oxygen than carbon does. Thus, they are extracted by the <strong>electrolytic reduction</strong> of their molten chlorides or oxides (e.g., Sodium is extracted by electrolyzing molten NaCl, where Na deposits at the cathode and Cl<sub>2</sub> gas liberates at the anode).</div>
+        
+        <div class="question">Q26B. How is copper extracted from its sulphide ore (Copper glance)?</div>
+        <div class="answer">Answer: Copper occurs as copper glance (Cu<sub>2</sub>S) in nature. It is a low reactivity metal. When Cu<sub>2</sub>S is heated in air (roasting), it partially oxidizes to form Copper (I) oxide.<br><code>2Cu<sub>2</sub>S + 3O<sub>2</sub> → 2Cu<sub>2</sub>O + 2SO<sub>2</sub></code><br>When the supply of air is stopped, the unreacted Cu<sub>2</sub>S reacts with the newly formed Cu<sub>2</sub>O (Auto-reduction) to form pure copper metal.<br><code>2Cu<sub>2</sub>O + Cu<sub>2</sub>S → 6Cu + SO<sub>2</sub></code></div>
+
+        <div class="question">Q26C. Give reasons: Carbonate and sulphide ores are usually converted into oxides during the process of extraction.</div>
+        <div class="answer">Answer: It is much easier to obtain a metal from its oxide form (through chemical reduction) as compared to its sulphide or carbonate form. Therefore, prior to reduction, sulphide and carbonate ores are converted to metal oxides via roasting and calcination respectively.</div>
+
+        <div class="question">Q26D. State the role of cryolite in the electrolytic reduction of alumina. (Advanced Concept)</div>
+        <div class="answer">Answer: Pure alumina (Al<sub>2</sub>O<sub>3</sub>) has a very high melting point (approx 2050 °C) and is a poor conductor of electricity. Cryolite (Na<sub>3</sub>AlF<sub>6</sub>) is added to the molten alumina to lower its melting point to about 900 °C and significantly increase the electrical conductivity of the mixture, making the electrolytic extraction of aluminium feasible and economical.</div>
+
+        <div class="question">Q26E. What is meant by concentration of ore?</div>
+        <div class="answer">Answer: The process of removing unwanted impurities like sand, rocky material, and earthly particles (gangue) from the mined ore before extracting the metal is called concentration or enrichment of the ore.</div>
+
+        <div class="question">Q26F. Explain the Thermite Process with a chemical equation and its application.</div>
+        <div class="answer">Answer: The Thermite process is a highly exothermic displacement reaction where aluminium powder is used to reduce metal oxides (like iron oxide) to metals. <br>Equation: <code>Fe<sub>2</sub>O<sub>3</sub>(s) + 2Al(s) → 2Fe(l) + Al<sub>2</sub>O<sub>3</sub>(s) + Heat</code><br>Application: Because the heat produced is so enormous, the iron is produced in the molten state. This molten iron is used to join broken railway tracks or cracked machine parts.</div>
+    </div>
+
+    <!-- TOPIC 7: REFINING -->
+    <div>
+        <h2 class="topic-heading">8. Refining of Metals (Electrolytic Refining)</h2>
+        
+        <p style="font-size: 1.3em;">Metals obtained by various reduction processes are impure. The most widely used method for refining impure metals (like Cu, Zn, Sn, Ni, Ag, Au) is <strong>Electrolytic Refining</strong>.</p>
+        
+        <ul style="font-size: 1.3em;">
+            <li><strong>Anode (+):</strong> A thick block of the <em>impure metal</em>.</li>
+            <li><strong>Cathode (−):</strong> A thin strip of the <em>pure metal</em>.</li>
+            <li><strong>Electrolyte:</strong> An aqueous solution of a salt of the metal being refined, acidified to increase conductivity (e.g., Acidified CuSO<sub>4</sub> for copper).</li>
+            <li><strong>Process:</strong> On passing electric current, the pure metal from the anode dissolves into the electrolyte as ions. An equivalent amount of pure metal ions from the electrolyte deposits on the cathode.</li>
+            <li><strong>Anode Mud:</strong> Soluble impurities go into the solution, whereas insoluble impurities (like gold, silver, and platinum in copper refining) settle down at the bottom of the anode and are known as anode mud.</li>
+        </ul>
+
+        <div class="image-container">
+            <!-- SVG Diagram for Electrolytic Refining -->
+            <svg width="500" height="350" viewBox="0 0 500 350" style="background-color: #f8fafc; border: 3px solid #cbd5e1; border-radius: 12px; box-shadow: 0 10px 20px rgba(0,0,0,0.15);">
+                <rect x="70" y="100" width="360" height="230" fill="none" stroke="#333" stroke-width="4"></rect>
+                <rect x="75" y="140" width="350" height="185" fill="#bae6fd"></rect>
+                
+                <!-- Electrodes -->
+                <rect x="130" y="60" width="50" height="230" fill="#a1a1aa" stroke="#333" stroke-width="2"></rect>
+                <text x="155" y="45" font-family="'Segoe UI', sans-serif" font-size="16" font-weight="bold" text-anchor="middle">Anode (+)</text>
+                <text x="155" y="170" font-family="'Segoe UI', sans-serif" font-size="14" font-weight="bold" text-anchor="middle" transform="rotate(-90 155 170)">(Impure Cu)</text>
+                
+                <rect x="320" y="60" width="15" height="230" fill="#fb923c" stroke="#333" stroke-width="2"></rect>
+                <text x="327" y="45" font-family="'Segoe UI', sans-serif" font-size="16" font-weight="bold" text-anchor="middle">Cathode (-)</text>
+                <text x="310" y="170" font-family="'Segoe UI', sans-serif" font-size="14" font-weight="bold" text-anchor="middle" transform="rotate(-90 310 170)">(Pure Cu)</text>
+
+                <!-- Battery and Wires -->
+                <path d="M 155 60 L 155 20 L 220 20" stroke="#333" stroke-width="3" fill="none"></path>
+                <path d="M 327 60 L 327 20 L 270 20" stroke="#333" stroke-width="3" fill="none"></path>
+                
+                <!-- Battery Symbol -->
+                <line x1="220" y1="5" x2="220" y2="35" stroke="#333" stroke-width="4"></line>
+                <line x1="235" y1="12" x2="235" y2="28" stroke="#333" stroke-width="4"></line>
+                <line x1="250" y1="5" x2="250" y2="35" stroke="#333" stroke-width="4"></line>
+                <line x1="265" y1="12" x2="265" y2="28" stroke="#333" stroke-width="4"></line>
+                <text x="242" y="55" font-family="'Segoe UI', sans-serif" font-size="14" font-weight="bold" text-anchor="middle">Battery / Key</text>
+
+                <!-- Ions -->
+                <text x="235" y="210" font-family="'Segoe UI', sans-serif" font-size="18" font-weight="bold" fill="#1d4ed8">Cu²⁺</text>
+                <path d="M 195 205 L 220 205" stroke="#1d4ed8" stroke-width="3" marker-end="url(#arrow-blue-refine)"></path>
+                <path d="M 270 205 L 310 205" stroke="#1d4ed8" stroke-width="3" marker-end="url(#arrow-blue-refine)"></path>
+                
+                <defs>
+                    <marker id="arrow-blue-refine" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto">
+                        <path d="M0,0 L0,6 L9,3 z" fill="#1d4ed8"></path>
+                    </marker>
+                </defs>
+
+                <!-- Anode Mud -->
+                <path d="M 110 325 Q 155 290 190 325" fill="#78350f"></path>
+                <text x="150" y="345" font-family="'Segoe UI', sans-serif" font-size="14" font-weight="bold" text-anchor="middle">Anode Mud</text>
+
+                <!-- Solution Label -->
+                <text x="245" y="280" font-family="'Segoe UI', sans-serif" font-size="16" font-weight="bold" text-anchor="middle" fill="#0369a1">Acidified CuSO₄ Solution</text>
+            </svg>
+        </div>
+
+        <!-- Questions on Refining -->
+        <h3 style="color: #047857; margin-top: 30px; font-size: 2em;">Extracted Questions &amp; Answers: Electrolytic Refining</h3>
+
+        <div class="question">Q27. In the electrolytic refining of a metal M, what would you take as the anode, cathode, and electrolyte? State the reactions occurring at electrodes.</div>
+        <div class="answer">Answer: <br><strong>Anode:</strong> Thick block of impure metal M.<br><strong>Cathode:</strong> Thin strip of pure metal M.<br><strong>Electrolyte:</strong> Aqueous solution of a soluble salt of metal M.<br><strong>At Anode (Oxidation):</strong> <code>M(s) [Impure] → M<sup>n+</sup>(aq) + n e<sup>−</sup></code><br><strong>At Cathode (Reduction):</strong> <code>M<sup>n+</sup>(aq) + n e<sup>−</sup> → M(s) [Pure]</code></div>
+
+        <div class="question">Q27B. During the electrolytic refining of copper, what happens to the impurities present in the impure copper block?</div>
+        <div class="answer">Answer: During the electrolytic refining of copper, the more reactive soluble impurities (like iron, nickel) dissolve and go into the electrolyte solution. The less reactive insoluble impurities (like gold, silver, and platinum) do not dissolve; instead, they fall to the bottom of the electrolytic cell beneath the anode. This collection of precious impurities is called anode mud.</div>
+    </div>
+
+    <!-- TOPIC 8: CORROSION -->
+    <div>
+        <h2 class="topic-heading">9. Corrosion and Its Prevention</h2>
+        
+        <div class="image-container">
+            <img src="https://picsum.photos/seed/rusting/800/400" alt="Rusting of Iron" referrerpolicy="no-referrer">
+            <p style="font-size: 1.2em; color: #6b7280; font-family: 'Segoe UI', sans-serif;">Figure 3: Rusting process of an iron chain</p>
+        </div>
+
+        <p style="font-size: 1.3em;">Corrosion is the gradual destruction of metals by the action of air, moisture, or a chemical on their surface.</p>
+        <ul style="font-size: 1.3em;">
+            <li><strong>Rusting of Iron:</strong> When exposed to moist air, iron acquires a reddish-brown flaky coating called rust. Formula: <code>Fe<sub>2</sub>O<sub>3</sub> · xH<sub>2</sub>O</code> (Hydrated Ferric Oxide). Both air and moisture are essential for rusting.</li>
+            <li><strong>Corrosion of Silver:</strong> Silver turns black on exposure to air due to reaction with hydrogen sulphide (H<sub>2</sub>S) gas, forming a black layer of Silver Sulphide (<code>Ag<sub>2</sub>S</code>).</li>
+            <li><strong>Corrosion of Copper:</strong> Copper reacts with moist carbon dioxide in the air and loses its shiny brown surface, gaining a green coat of Basic Copper Carbonate (<code>CuCO<sub>3</sub> · Cu(OH)<sub>2</sub></code>).</li>
+        </ul>
+
+        <h3 style="color: #1e3a8a; font-size: 1.8em;">Prevention of Corrosion</h3>
+        <p style="font-size: 1.3em;">Corrosion can be prevented by ensuring the metal does not come into contact with air and moisture. Methods include:</p>
+        <ul style="font-size: 1.3em;">
+            <li>Painting, oiling, or greasing (barrier protection).</li>
+            <li><strong>Galvanization:</strong> Coating iron or steel objects with a thin layer of Zinc. Zinc is more reactive than iron, so even if the coating breaks, the zinc oxidizes preferentially (sacrificial protection), saving the iron.</li>
+            <li>Tinning, Chrome plating, and Anodizing (forming a thick Al<sub>2</sub>O<sub>3</sub> layer on Aluminium).</li>
+            <li><strong>Alloying:</strong> Mixing the metal with other metals/non-metals (e.g., making Stainless Steel).</li>
+        </ul>
+
+        <!-- Questions on Corrosion -->
+        <h3 style="color: #047857; margin-top: 30px; font-size: 2em;">Extracted Questions &amp; Answers: Corrosion</h3>
+
+        <div class="question">Q28. What is meant by rusting? With labelled diagrams, describe an activity to find out the conditions under which iron rusts.</div>
+        <div class="answer">Answer: The process in which iron reacts with oxygen and moisture to form a reddish-brown coating (hydrated ferric oxide) is called rusting.<br><strong>Activity:</strong> Take three test tubes A, B, and C, and place clean iron nails in each.<br><em>Tube A:</em> Add tap water (contains dissolved air) and leave it open. (Nail exposed to both Air and Water).<br><em>Tube B:</em> Add boiled distilled water (no dissolved air) and pour a layer of oil on top to prevent air from entering. (Nail exposed to Water only).<br><em>Tube C:</em> Add anhydrous Calcium Chloride (a drying agent) and cork it tight. (Nail exposed to Dry Air only).<br><strong>Observation:</strong> After a few days, nails rust ONLY in Tube A. Nails in Tube B and C do not rust. <br><strong>Conclusion:</strong> Both oxygen (air) and moisture (water) are essential for rusting.</div>
+
+        <div class="question">Q29. You must have seen tarnished copper vessels being cleaned with lemon or tamarind juice. Explain why these sour substances are effective in cleaning the vessels.</div>
+        <div class="answer">Answer: Copper vessels get tarnished due to the formation of a green layer of basic copper carbonate, which is basic in nature. Lemon and tamarind juice contain natural acids (citric and tartaric acid). The acid reacts with the basic copper carbonate, neutralizing and dissolving it. This removes the green layer, restoring the shiny brown surface of the copper vessel.</div>
+
+        <div class="question">Q30. Explain why, the galvanised iron article is protected against rusting even if the zinc layer is broken.</div>
+        <div class="answer">Answer: Zinc is more reactive than iron (placed above iron in the reactivity series). Due to this, even if the zinc layer is broken and iron is exposed, zinc undergoes oxidation in preference to iron. This "sacrificial protection" ensures the iron article does not rust as long as zinc is present nearby.</div>
+
+        <div class="question">Q30B. Name the chemical compound formed when silver gets tarnished.</div>
+        <div class="answer">Answer: Silver reacts with trace amounts of Hydrogen Sulphide (H<sub>2</sub>S) gas present in the air to form a black compound called Silver Sulphide (Ag<sub>2</sub>S).</div>
+
+        <div class="question">Q30C. Why does aluminium not corrode easily despite being a highly reactive metal?</div>
+        <div class="answer">Answer: When aluminium is exposed to air, it reacts with oxygen to form a thin, highly cohesive, and tightly adhering protective layer of Aluminium Oxide (Al<sub>2</sub>O<sub>3</sub>) over its surface. This layer acts as a barrier, preventing atmospheric oxygen and moisture from coming in contact with the inner bulk of the metal, thus stopping further corrosion.</div>
+    </div>
+
+    <!-- TOPIC 9: ALLOYS -->
+    <div>
+        <h2 class="topic-heading">10. Alloys</h2>
+        
+        <p style="font-size: 1.3em;">An alloy is a <strong>homogeneous mixture</strong> of two or more metals, or a metal and a non-metal. It is prepared by melting the primary metal and then dissolving the other elements in definite proportions, followed by cooling to room temperature. Alloying improves the properties of metals (e.g., prevents rusting, increases hardness, lowers melting point, changes electrical conductivity).</p>
+        
+        <table>
+            <thead>
+                <tr>
+                    <th>Alloy Name</th>
+                    <th>Constituents</th>
+                    <th>Special Properties / Uses</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><strong>Brass</strong></td>
+                    <td>Copper (Cu) + Zinc (Zn)</td>
+                    <td>More malleable, corrosion-resistant, poorer conductor than pure Cu. Used for utensils, decorative items, hardware.</td>
+                </tr>
+                <tr>
+                    <td><strong>Bronze</strong></td>
+                    <td>Copper (Cu) + Tin (Sn)</td>
+                    <td>Hard, highly corrosion-resistant, poor conductor. Used for statues, coins, medals, ship propellers.</td>
+                </tr>
+                <tr>
+                    <td><strong>Solder</strong></td>
+                    <td>Lead (Pb) + Tin (Sn)</td>
+                    <td>Has a very low melting point. Used for welding/soldering electrical wires.</td>
+                </tr>
+                <tr>
+                    <td><strong>Stainless Steel</strong></td>
+                    <td>Iron (Fe) + Nickel (Ni) + Chromium (Cr) + Carbon (C)</td>
+                    <td>Hard, strong, does not rust at all. Used for utensils, surgical instruments, cutlery.</td>
+                </tr>
+                <tr>
+                    <td><strong>Duralumin</strong></td>
+                    <td>Aluminium (Al) + Cu + Mg + Mn</td>
+                    <td>Very light and strong as steel. Used for aircraft bodies, space vehicles, pressure cookers.</td>
+                </tr>
+                <tr>
+                    <td><strong>Magnalium</strong></td>
+                    <td>Aluminium (Al) + Magnesium (Mg)</td>
+                    <td>Light, hard, and tough. Used in making scientific balances and light instruments.</td>
+                </tr>
+                <tr>
+                    <td><strong>Amalgam</strong></td>
+                    <td>Mercury (Hg) + Any other metal (e.g., Ag, Sn, Zn)</td>
+                    <td>Used in dental fillings (Silver-tin amalgam), reducing agents in chemistry.</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <div style="background-color: #fef3c7; padding: 30px; border-left: 8px solid #eab308; margin: 30px 0; font-size: 1.2em;">
+            <h4 style="margin-top: 0; color: #a16207; font-size: 1.5em; font-family: 'Segoe UI', sans-serif;">Alloying of Gold</h4>
+            <p>Pure gold is known as <strong>24 carat gold</strong> and is extremely soft. It is unsuitable for making jewellery because it loses shape easily. To make it hard and durable, it is alloyed with either Silver or Copper. Jewellery is commonly made of <strong>22 carat gold</strong>, which means 22 parts of pure gold is mixed with 2 parts of copper or silver.</p>
+        </div>
+
+        <!-- Questions on Alloys -->
+        <h3 style="color: #047857; margin-top: 30px; font-size: 2em;">Extracted Questions &amp; Answers: Alloys</h3>
+
+        <div class="question">Q31. Which property of solder makes it suitable for welding electrical wires?</div>
+        <div class="answer">Answer: Solder is an alloy of Lead (Pb) and Tin (Sn). It has a very low melting point, which makes it highly suitable for melting easily and soldering/welding electrical wires together without melting the wires themselves.</div>
+
+        <div class="question">Q32. In stainless steel, iron metal is alloyed with:<br>(a) Cu and Cr &nbsp;&nbsp; (b) Cr and Ni &nbsp;&nbsp; (c) Cr and Sn &nbsp;&nbsp; (d) Cu and Ni</div>
+        <div class="answer">Answer: (b) Cr and Ni. Stainless steel is an alloy of Iron, Nickel, and Chromium (with a little carbon), which makes it hard and completely rust-proof.</div>
+
+        <div class="question">Q33. What is an amalgam? Give an example.</div>
+        <div class="answer">Answer: If one of the constituent metals in an alloy is Mercury (Hg), then the alloy is specifically known as an amalgam. Example: Sodium amalgam (mixture of Na and Hg) or Dental amalgam (Hg + Ag + Sn).</div>
+
+        <div class="question">Q33B. What is 24-carat gold? How will you convert it into 22-carat gold?</div>
+        <div class="answer">Answer: Pure gold, completely free of any other metals, is known as 24-carat gold. It is very soft. To convert it into 22-carat gold (which is harder and suitable for jewellery), 22 parts of pure gold are melted and homogeneously mixed with 2 parts of either silver or copper.</div>
+    </div>
+
+    <!-- EXHAUSTIVE MCQ VAULT -->
+    <div>
+        <h2 class="topic-heading">11. Comprehensive 100% MCQ &amp; Reasoning Vault</h2>
+        <p style="font-size: 1.3em;"><em>Collated multiple choice and objective questions extracted exhaustively from all standard board sources (NCERT, Exemplar, PYQs).</em></p>
+
+        <div class="question">Q34. The number of valence electrons in outermost shell of the atom of a non-metal:<br>(a) 1, 2 or 3 &nbsp;&nbsp; (b) 3, 4 or 5 &nbsp;&nbsp; (c) 5, 6 or 7 &nbsp;&nbsp; (d) 5, 6 or 8</div>
+        <div class="answer">Answer: (c) 5, 6 or 7. (Usually 4 to 8, but specifically 5, 6, 7 are typical non-metal reactive valence counts).</div>
+
+        <div class="question">Q35. Which option classifies the substance based on their physical properties: Lustrous / Good conductor / Malleable / Bad conductor?<br>(a) Graphite and silver / Copper / Iron / Rubber<br>(b) Copper / Rubber / Iron / Graphite and silver<br>(c) Copper / Graphite and silver / Iron / Rubber<br>(d) Copper / Graphite and silver / Rubber / Iron</div>
+        <div class="answer">Answer: (c) Lustrous: Copper. Good conductor: Graphite and Silver. Malleable: Iron. Bad conductor: Rubber.</div>
+
+        <div class="question">Q36. Food cans are coated with tin and not with zinc because:<br>(a) zinc is costlier than tin.<br>(b) zinc has a higher melting point than tin.<br>(c) zinc is more reactive than tin.<br>(d) zinc is less reactive than tin.</div>
+        <div class="answer">Answer: (c) zinc is more reactive than tin. Thus it reacts with organic acids present in food to form toxic compounds.</div>
+
+        <div class="question">Q37. Which of the following pairs will give displacement reactions?<br>(a) NaCl solution and copper metal<br>(b) MgCl<sub>2</sub> solution and aluminium metal<br>(c) FeSO<sub>4</sub> solution and silver metal<br>(d) AgNO<sub>3</sub> solution and copper metal.</div>
+        <div class="answer">Answer: (d) AgNO<sub>3</sub> solution and copper metal. Copper is more reactive than Silver (Ag), hence it will displace silver from silver nitrate solution.</div>
+
+        <div class="question">Q38. An element reacts with oxygen to give a compound with a high melting point. This compound is also soluble in water. The element is likely to be:<br>(a) calcium &nbsp;&nbsp; (b) carbon &nbsp;&nbsp; (c) silicon &nbsp;&nbsp; (d) iron</div>
+        <div class="answer">Answer: (a) calcium. Calcium forms Calcium Oxide (CaO), an ionic compound with a high melting point, which dissolves in water to form Calcium Hydroxide.</div>
+
+        <div class="question">Q39. What happens when calcium is treated with water?<br>(i) It does not react with water<br>(ii) It reacts violently with water<br>(iii) It reacts less violently with water<br>(iv) Bubbles of hydrogen gas formed stick to the surface of calcium<br>(a) (i) and (iv) &nbsp;&nbsp; (b) (ii) and (iii) &nbsp;&nbsp; (c) (i) and (ii) &nbsp;&nbsp; (d) (iii) and (iv)</div>
+        <div class="answer">Answer: (d) (iii) and (iv). It reacts less violently and H<sub>2</sub> bubbles stick to it, making it float.</div>
+
+        <div class="question">Q40. Assertion (A): Zinc becomes dull in moist air. <br> Reason (R): Zinc is coated by a thin film of its basic carbonate in moist air.</div>
+        <div class="answer">Answer: (a) Both A and R are true and R is the correct explanation of A.</div>
+
+        <div class="question">Q41. Assertion (A): Highly reactive metals are obtained by electrolytic reduction of their molten ore. <br> Reason (R): Highly reactive metals can be extracted by chemical reduction.</div>
+        <div class="answer">Answer: (c) Assertion is true but Reason is false. Highly reactive metals CANNOT be extracted by chemical reduction (e.g., with carbon) because they have a higher affinity for oxygen.</div>
+        
+        <div class="question">Q42. Which of the following metals liberate hydrogen gas with 5% HNO<sub>3</sub>?<br>(i) Cu &nbsp;&nbsp; (ii) Zn &nbsp;&nbsp; (iii) Mn &nbsp;&nbsp; (iv) Mg<br>(a) (i) and (ii) &nbsp;&nbsp; (b) (ii) and (iii) &nbsp;&nbsp; (c) (iii) and (iv) &nbsp;&nbsp; (d) (i) and (iv)</div>
+        <div class="answer">Answer: (c) (iii) and (iv). Only Magnesium (Mg) and Manganese (Mn) react with very dilute nitric acid to evolve H<sub>2</sub> gas.</div>
+
+        <div class="question">Q43. Assertion (A): Aluminium is extracted from bauxite ore by electrolytic reduction.<br>Reason (R): Aluminium is a highly reactive metal and cannot be reduced by carbon.</div>
+        <div class="answer">Answer: (a) Both A and R are true and R is the correct explanation of A. Bauxite is purified to Al<sub>2</sub>O<sub>3</sub> and electrolyzed because carbon cannot break the strong Al-O bond.</div>
+
+        <div class="question">Q44. Which among the following alloys contain non-metal as one of its constituents?<br>(a) Brass &nbsp;&nbsp; (b) Amalgam &nbsp;&nbsp; (c) Gun metal &nbsp;&nbsp; (d) Steel</div>
+        <div class="answer">Answer: (d) Steel. Steel is an alloy of iron (metal) and carbon (non-metal). Carbon gives steel its hardness.</div>
+
+        <div class="question">Q45. Case Study: A student dropped a few pieces of marble (CaCO<sub>3</sub>) in dilute hydrochloric acid contained in a test tube. The evolved gas was then passed through lime water. What change would be observed in lime water?<br>(a) Turns red <br>(b) Turns milky <br>(c) Becomes colorless <br>(d) Turns blue</div>
+        <div class="answer">Answer: (b) Turns milky. The reaction between CaCO<sub>3</sub> and HCl produces Carbon Dioxide (CO<sub>2</sub>) gas. When CO<sub>2</sub> is passed through lime water, it forms insoluble calcium carbonate, making it turn milky.</div>
+
+        <div class="question">Q46. Which of the following metals exist in their native state in nature?<br>(i) Cu (ii) Au (iii) Zn (iv) Ag<br>(a) (i) and (ii) &nbsp;&nbsp; (b) (ii) and (iii) &nbsp;&nbsp; (c) (ii) and (iv) &nbsp;&nbsp; (d) (iii) and (iv)</div>
+        <div class="answer">Answer: (c) (ii) and (iv). Gold (Au) and Silver (Ag) are extremely unreactive metals, so they exist in a free or native state in nature.</div>
+
+        <div class="question">Q47. Generally, metals react with acids to give salt and hydrogen gas. Which of the following acids does not give hydrogen gas on reacting with metals (except Mn and Mg)?<br>(a) H<sub>2</sub>SO<sub>4</sub> &nbsp;&nbsp; (b) HCl &nbsp;&nbsp; (c) HNO<sub>3</sub> &nbsp;&nbsp; (d) All of these</div>
+        <div class="answer">Answer: (c) HNO<sub>3</sub>. Nitric acid is a strong oxidising agent and oxidises the produced hydrogen to water.</div>
+
+        <div class="question">Q48. Which of the following are not ionic compounds?<br>(i) KCl (ii) HCl (iii) CCl<sub>4</sub> (iv) NaCl<br>(a) (i) and (ii) &nbsp;&nbsp; (b) (ii) and (iii) &nbsp;&nbsp; (c) (iii) and (iv) &nbsp;&nbsp; (d) (i) and (iii)</div>
+        <div class="answer">Answer: (b) (ii) and (iii). Both HCl and CCl<sub>4</sub> are formed by the sharing of electrons between non-metals, so they are covalent, not ionic.</div>
+
+        <div class="question">Q49. Electrical wires have a coating of an insulating material. The material generally used is:<br>(a) Sulphur &nbsp;&nbsp; (b) Graphite &nbsp;&nbsp; (c) PVC &nbsp;&nbsp; (d) All can be used</div>
+        <div class="answer">Answer: (c) PVC. Polyvinyl chloride is an excellent plastic insulator. Graphite conducts electricity, and sulphur is too brittle.</div>
+
+        <div class="question">Q50. The non-metal which is a liquid at room temperature is:<br>(a) Mercury &nbsp;&nbsp; (b) Bromine &nbsp;&nbsp; (c) Carbon &nbsp;&nbsp; (d) Helium</div>
+        <div class="answer">Answer: (b) Bromine. (Note: Mercury is a liquid, but it is a metal).</div>
+
+        <div class="question">Q51. Which of the following properties is not generally exhibited by ionic compounds?<br>(a) Solubility in water<br>(b) Electrical conductivity in solid state<br>(c) High melting and boiling points<br>(d) Electrical conductivity in molten state</div>
+        <div class="answer">Answer: (b) Electrical conductivity in solid state. Ionic compounds do not conduct in the solid state as their ions are immobile.</div>
+
+        <div class="question">Q52. Galvanisation is a method of protecting iron from rusting by coating it with a thin layer of:<br>(a) Gallium &nbsp;&nbsp; (b) Aluminium &nbsp;&nbsp; (c) Zinc &nbsp;&nbsp; (d) Silver</div>
+        <div class="answer">Answer: (c) Zinc. Zinc undergoes sacrificial oxidation to protect the iron underneath.</div>
+
+        <div class="question">Q53. Stainless steel is very useful material for our life. In stainless steel, iron is mixed with:<br>(a) Ni and Cr &nbsp;&nbsp; (b) Cu and Cr &nbsp;&nbsp; (c) Ni and Cu &nbsp;&nbsp; (d) Cu and Au</div>
+        <div class="answer">Answer: (a) Ni and Cr. The addition of Nickel and Chromium gives it hardness and makes it rust-proof.</div>
+
+        <div class="question">Q54. If copper is kept open in air, it slowly loses its shining brown surface and gains a green coating. It is due to the formation of:<br>(a) CuSO<sub>4</sub> &nbsp;&nbsp; (b) CuCO<sub>3</sub> &nbsp;&nbsp; (c) Cu(NO<sub>3</sub>)<sub>2</sub> &nbsp;&nbsp; (d) CuO</div>
+        <div class="answer">Answer: (b) CuCO<sub>3</sub>. Specifically, basic copper carbonate (CuCO<sub>3</sub> · Cu(OH)<sub>2</sub>).</div>
+
+        <div class="question">Q55. During electrolytic refining of zinc, it gets:<br>(a) deposited on cathode <br>(b) deposited on anode <br>(c) deposited on cathode as well as anode <br>(d) remains in the solution</div>
+        <div class="answer">Answer: (a) deposited on cathode. In electrolytic refining, pure metal always deposits at the negative electrode (cathode).</div>
+    </div>
+
+    <!-- NEW VAULT: ASSERTION & REASONING -->
+    <div>
+        <h2 class="topic-heading">12. Advanced Assertion &amp; Reason (A-R) Vault</h2>
+        <p style="font-size: 1.3em;"><em>Directions for A-R Questions:</em><br>
+        <strong>(A)</strong> Both A and R are true, and R is the correct explanation of A.<br>
+        <strong>(B)</strong> Both A and R are true, but R is NOT the correct explanation of A.<br>
+        <strong>(C)</strong> A is true, but R is false.<br>
+        <strong>(D)</strong> A is false, but R is true.</p>
+
+        <div class="question">Q56. Assertion (A): Zinc is used for galvanising iron. <br>Reason (R): Zinc is more reactive than iron and acts as a sacrificial metal.</div>
+        <div class="answer">Answer: (A). Since zinc is more reactive than iron, it oxidises preferentially, thereby protecting the iron underneath from rusting.</div>
+
+        <div class="question">Q57. Assertion (A): Platinum, gold, and silver are used to make jewellery. <br>Reason (R): They are highly reactive metals.</div>
+        <div class="answer">Answer: (C). Assertion is true (they are used for jewellery due to their high lustre and malleability), but the Reason is false because they are actually highly <em>unreactive</em> (noble) metals, which is why they do not corrode.</div>
+
+        <div class="question">Q58. Assertion (A): Ionic compounds have high melting and boiling points. <br>Reason (R): A large amount of energy is required to break the strong inter-ionic attraction.</div>
+        <div class="answer">Answer: (A). The strong electrostatic forces between cations and anions in the 3D lattice necessitate massive heat energy to break the bonds.</div>
+
+        <div class="question">Q59. Assertion (A): Magnesium starts floating when placed in hot water. <br>Reason (R): Magnesium is lighter than water.</div>
+        <div class="answer">Answer: (C). Assertion is true, but the Reason is false. It floats not because it is lighter than water, but because bubbles of hydrogen gas evolved in the reaction stick to the metal surface, creating buoyancy.</div>
+
+        <div class="question">Q60. Assertion (A): Silver articles become black after some time when exposed to air. <br>Reason (R): It reacts with atmospheric carbon dioxide to form a coating of silver carbonate.</div>
+        <div class="answer">Answer: (C). Assertion is true, but Reason is false. Silver reacts with hydrogen sulphide (H<sub>2</sub>S) in the air, not carbon dioxide, forming a black layer of Silver Sulphide (Ag<sub>2</sub>S).</div>
+
+        <div class="question">Q61. Assertion (A): Electrical wires are made of copper. <br>Reason (R): Copper is a good conductor of electricity and highly ductile.</div>
+        <div class="answer">Answer: (A). The properties of high electrical conductivity and ductility make copper the ideal choice for wires.</div>
+    </div>
+
+    <!-- NEW VAULT: COMPETENCY & CASE-BASED -->
+    <div>
+        <h2 class="topic-heading">13. Competency &amp; Case-Based Study Vault</h2>
+        <p style="font-size: 1.3em;"><em>High Order Thinking Skills (HOTS) and structured passage questions based on experimental data.</em></p>
+
+        <div class="case-study">
+            <h4>Case Study 1: Unknown Metals and Displacement</h4>
+            <p style="font-size: 1.2em;">A student places pieces of three unknown metals X, Y, and Z in different salt solutions to study their reactivity. Based on the observations recorded below, answer the questions that follow.</p>
+            <table style="width: 100%; border: 1px solid #c2410c; margin-top: 10px;">
+                <tbody><tr style="background-color: #ffedd5;"><th>Metal</th><th>FeSO<sub>4</sub> (Green)</th><th>CuSO<sub>4</sub> (Blue)</th><th>AgNO<sub>3</sub> (Colorless)</th></tr>
+                <tr><td><strong>Metal X</strong></td><td>No Reaction</td><td>Displaces Copper</td><td>Displaces Silver</td></tr>
+                <tr><td><strong>Metal Y</strong></td><td>Displaces Iron</td><td>Displaces Copper</td><td>Displaces Silver</td></tr>
+                <tr><td><strong>Metal Z</strong></td><td>No Reaction</td><td>No Reaction</td><td>Displaces Silver</td></tr>
+            </tbody></table>
+
+            <div class="question">Q62. Based on the table, arrange the metals X, Y, Z, Iron (Fe), Copper (Cu), and Silver (Ag) in decreasing order of reactivity.</div>
+            <div class="answer">Answer: <br>1. Y displaces Iron, so Y &gt; Fe.<br>2. X does not displace Iron but displaces Copper, so Fe &gt; X &gt; Cu.<br>3. Z displaces Silver but not Copper, so Cu &gt; Z &gt; Ag.<br>Final sequence: <strong>Y &gt; Fe &gt; X &gt; Cu &gt; Z &gt; Ag</strong>.</div>
+
+            <div class="question">Q63. Which of the metals (X, Y, or Z) is likely to be Zinc? Justify.</div>
+            <div class="answer">Answer: Metal Y is likely Zinc because Zinc is positioned above Iron in the reactivity series and thus is capable of displacing Iron from FeSO<sub>4</sub>. Metals X and Z cannot be Zinc because they failed to displace Iron.</div>
+
+            <div class="question">Q64. What color change will be observed when Metal X is placed in the CuSO<sub>4</sub> solution?</div>
+            <div class="answer">Answer: Metal X displaces copper. Therefore, the blue color of the Copper Sulphate (CuSO<sub>4</sub>) solution will slowly fade away, becoming colorless or adopting the color of Metal X's newly formed salt solution, and reddish-brown copper metal will deposit on X.</div>
+        </div>
+
+        <div class="case-study">
+            <h4>Case Study 2: Anodising and Protective Layers</h4>
+            <p style="font-size: 1.2em;">Anodising is a process of forming a thick oxide layer of aluminium. Aluminium naturally develops a thin oxide layer when exposed to air. This aluminium oxide coat makes it resistant to further corrosion. However, the resistance can be improved further by making the oxide layer thicker artificially during anodising. During this process, a clean aluminium article is made the anode and is electrolysed with dilute sulphuric acid.</p>
+            
+            <div class="question">Q65. Why is aluminium preferred over iron for making aircraft bodies, despite iron being stronger?</div>
+            <div class="answer">Answer: Aluminium is highly preferred because it is much lighter than iron (low density), and its natural oxide layer (Al<sub>2</sub>O<sub>3</sub>) makes it highly resistant to corrosion (rusting), unlike iron.</div>
+
+            <div class="question">Q66. Which gas is evolved at the anode during the anodising process of aluminium?</div>
+            <div class="answer">Answer: Oxygen gas is evolved at the anode. This oxygen reacts with the aluminium anode to form a thicker, protective aluminium oxide layer.</div>
+
+            <div class="question">Q67. Can anodised aluminium be easily dyed? Give a reason.</div>
+            <div class="answer">Answer: Yes, the thick oxide layer formed during anodising is highly porous in nature. These pores can easily absorb dyes, allowing the aluminium articles to be given attractive, long-lasting colors.</div>
+        </div>
+    </div>
+
+</div>
+    </div>
+  </div>
+</body>
+</html>
